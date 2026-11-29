@@ -1,0 +1,408 @@
+{
+  "area": "electrostatics",
+  "retrieved_on": "2026-11-29",
+  "scope": "Focused expedition exv-8lk.4 (bucket 4): periodic Coulomb machinery, boundary kernels, multipoles, charged cells, applied fields. Fills the campaign's thinnest bucket.",
+  "records": [
+    {
+      "id": "electro-sohier-2017",
+      "kind": "paper",
+      "title": "sohier-2017-2d-dfpt",
+      "authors": null,
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/1705.04973",
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Electrostatics expedition acquisition; see docs/research/expeditions/electrostatics-boundaries.md",
+      "inspection": "Acquired and hash-verified during the electrostatics expedition 2026-11-29; reading depth per the report's scope record (SS10).",
+      "license": "arXiv non-exclusive license; copyright APS",
+      "license_url": null,
+      "version": null,
+      "journal_ref": "Phys. Rev. B 96, 075448 (2017)",
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/electrostatics/sohier-2017-2d-dfpt.pdf",
+          "url": "https://arxiv.org/pdf/1705.04973",
+          "sha256": "2a64d0291a511dc8e62300edd3d2f4491184aa233078bc03d68e021124c5156b",
+          "bytes": 779362,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "electro-sohier-2015",
+      "kind": "paper",
+      "title": "sohier-2015-2d-cutoff-dfpt",
+      "authors": null,
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/1503.02530",
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Electrostatics expedition acquisition; see docs/research/expeditions/electrostatics-boundaries.md",
+      "inspection": "Acquired and hash-verified during the electrostatics expedition 2026-11-29; reading depth per the report's scope record (SS10).",
+      "license": "arXiv non-exclusive license; copyright APS",
+      "license_url": null,
+      "version": null,
+      "journal_ref": "Phys. Rev. B 91, 165428 (2015)",
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/electrostatics/sohier-2015-2d-cutoff-dfpt.pdf",
+          "url": "https://arxiv.org/pdf/1503.02530",
+          "sha256": "7f92df8f29de8dafecbcfa2181759b2857d89e16251cc00d57a56a065b15d64b",
+          "bytes": 244780,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "electro-rozzi-2006",
+      "kind": "paper",
+      "title": "rozzi-2006-coulomb-cutoff",
+      "authors": null,
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/cond-mat/0601031",
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Electrostatics expedition acquisition; see docs/research/expeditions/electrostatics-boundaries.md",
+      "inspection": "Acquired and hash-verified during the electrostatics expedition 2026-11-29; reading depth per the report's scope record (SS10).",
+      "license": "arXiv non-exclusive license; copyright APS",
+      "license_url": null,
+      "version": null,
+      "journal_ref": "Phys. Rev. B 73, 205119 (2006)",
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/electrostatics/rozzi-2006-coulomb-cutoff.pdf",
+          "url": "https://arxiv.org/pdf/cond-mat/0601031",
+          "sha256": "077971b433a891e2050ddb6a40cda6e68b13b9eaca7a66ce726df873ae9d83cd",
+          "bytes": 385414,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "electro-rozzi-2009",
+      "kind": "paper",
+      "title": "rozzi-2009-2d-cutoff",
+      "authors": null,
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/0903.0707",
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Electrostatics expedition acquisition; see docs/research/expeditions/electrostatics-boundaries.md",
+      "inspection": "Acquired and hash-verified during the electrostatics expedition 2026-11-29; reading depth per the report's scope record (SS10).",
+      "license": "arXiv non-exclusive license",
+      "license_url": null,
+      "version": null,
+      "journal_ref": "arXiv:0903.0707 (2D-electron-gas companion of Rozzi 2006)",
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/electrostatics/rozzi-2009-2d-cutoff.pdf",
+          "url": "https://arxiv.org/pdf/0903.0707",
+          "sha256": "2951b71d9687a5727d39a976934b7d00a1c1a361ae363b2863f1c76ae0d59a3a",
+          "bytes": 100917,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "electro-sundararaman-2013",
+      "kind": "paper",
+      "title": "sundararaman-arias-2013-ws-truncation",
+      "authors": null,
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/1302.6204",
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Electrostatics expedition acquisition; see docs/research/expeditions/electrostatics-boundaries.md",
+      "inspection": "Acquired and hash-verified during the electrostatics expedition 2026-11-29; reading depth per the report's scope record (SS10).",
+      "license": "arXiv non-exclusive license; copyright APS",
+      "license_url": null,
+      "version": null,
+      "journal_ref": "Phys. Rev. B 87, 165122 (2013) companion: exchange-variant, arXiv:1302.6204",
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/electrostatics/sundararaman-arias-2013-ws-truncation.pdf",
+          "url": "https://arxiv.org/pdf/1302.6204",
+          "sha256": "d3e13cc3d99a8e4461a4d066b42c3cb267937c622f3d43269adf3794167523cf",
+          "bytes": 598719,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "electro-stengel-2009",
+      "kind": "paper",
+      "title": "stengel-2009-displacement-variable",
+      "authors": null,
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/0806.0844",
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Electrostatics expedition acquisition; see docs/research/expeditions/electrostatics-boundaries.md",
+      "inspection": "Acquired and hash-verified during the electrostatics expedition 2026-11-29; reading depth per the report's scope record (SS10).",
+      "license": "arXiv non-exclusive license",
+      "license_url": null,
+      "version": null,
+      "journal_ref": "Nature Physics 5, 304 (2009) preprint (arXiv:0806.0844v2)",
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/electrostatics/stengel-2009-displacement-variable.pdf",
+          "url": "https://arxiv.org/pdf/0806.0844",
+          "sha256": "d5141b85d11677973120af02516e58510bd2c3e4b93bd29fa1b89677249d327f",
+          "bytes": 237986,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "electro-kumagai-oba-2014",
+      "kind": "paper",
+      "title": "kumagai-oba-2014-fnv",
+      "authors": null,
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/1402.1226",
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Electrostatics expedition acquisition; see docs/research/expeditions/electrostatics-boundaries.md",
+      "inspection": "Acquired and hash-verified during the electrostatics expedition 2026-11-29; reading depth per the report's scope record (SS10).",
+      "license": "arXiv non-exclusive license; copyright APS",
+      "license_url": null,
+      "version": null,
+      "journal_ref": "Phys. Rev. B 89, 195205 (2014)",
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/electrostatics/kumagai-oba-2014-fnv.pdf",
+          "url": "https://arxiv.org/pdf/1402.1226",
+          "sha256": "143c98e989f8092fcd9ba05faed25f3debce9171113b0bf2a8a4e9309542d058",
+          "bytes": 547633,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "electro-deleeuw-1980",
+      "kind": "paper",
+      "title": "spherical boundary-condition series for Ewald sums",
+      "authors": [
+        "de Leeuw, Perram, Smith"
+      ],
+      "year": 1980,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Original derivation owed; access blocked during the electrostatics expedition.",
+      "inspection": "Not acquired (access blocked, not bypassed). SS3.2/SS9.1; stands in: rozzi-2006 classification",
+      "license": "Publisher copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "metadata-only",
+      "access_note": "Blocked 2026-11-29; see docs/research/expeditions/electrostatics-boundaries.md SS9/SS10 for stand-ins and triggers.",
+      "assets": []
+    },
+    {
+      "id": "electro-makov-payne",
+      "kind": "paper",
+      "title": "finite-size corrections for charged defects",
+      "authors": [
+        "Makov, Payne"
+      ],
+      "year": 1995,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Original derivation owed; access blocked during the electrostatics expedition.",
+      "inspection": "Not acquired (access blocked, not bypassed). SS9.4; stands in: kumagai-oba + code + wiki",
+      "license": "Publisher copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "metadata-only",
+      "access_note": "Blocked 2026-11-29; see docs/research/expeditions/electrostatics-boundaries.md SS9/SS10 for stand-ins and triggers.",
+      "assets": []
+    },
+    {
+      "id": "electro-neugebauer-scheffler",
+      "kind": "paper",
+      "title": "slab dipole correction",
+      "authors": [
+        "Neugebauer, Scheffler"
+      ],
+      "year": 1992,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Original derivation owed; access blocked during the electrostatics expedition.",
+      "inspection": "Not acquired (access blocked, not bypassed). SS9.2; stands in: implementations + public docs",
+      "license": "Publisher copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "metadata-only",
+      "access_note": "Blocked 2026-11-29; see docs/research/expeditions/electrostatics-boundaries.md SS9/SS10 for stand-ins and triggers.",
+      "assets": []
+    },
+    {
+      "id": "electro-bengtsson",
+      "kind": "paper",
+      "title": "dipole-quadrupole slab correction",
+      "authors": [
+        "Bengtsson"
+      ],
+      "year": 1999,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Original derivation owed; access blocked during the electrostatics expedition.",
+      "inspection": "Not acquired (access blocked, not bypassed). SS9.2; quadrupole extension owed",
+      "license": "Publisher copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "metadata-only",
+      "access_note": "Blocked 2026-11-29; see docs/research/expeditions/electrostatics-boundaries.md SS9/SS10 for stand-ins and triggers.",
+      "assets": []
+    },
+    {
+      "id": "electro-otani-sugino",
+      "kind": "paper",
+      "title": "ESM boundary conditions",
+      "authors": [
+        "Otani, Sugino"
+      ],
+      "year": 2006,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Original derivation owed; access blocked during the electrostatics expedition.",
+      "inspection": "Not acquired (access blocked, not bypassed). SS9.3; stands in: QE structural reading",
+      "license": "Publisher copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "metadata-only",
+      "access_note": "Blocked 2026-11-29; see docs/research/expeditions/electrostatics-boundaries.md SS9/SS10 for stand-ins and triggers.",
+      "assets": []
+    },
+    {
+      "id": "electro-leslie-gillan",
+      "kind": "paper",
+      "title": "charged-cell correction origin",
+      "authors": [
+        "Leslie, Gillan"
+      ],
+      "year": 1985,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Original derivation owed; access blocked during the electrostatics expedition.",
+      "inspection": "Not acquired (access blocked, not bypassed). SS9.4",
+      "license": "Publisher copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "metadata-only",
+      "access_note": "Blocked 2026-11-29; see docs/research/expeditions/electrostatics-boundaries.md SS9/SS10 for stand-ins and triggers.",
+      "assets": []
+    },
+    {
+      "id": "electro-freysoldt-2014",
+      "kind": "paper",
+      "title": "charged-defect correction review",
+      "authors": [
+        "Freysoldt et al."
+      ],
+      "year": 2014,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Original derivation owed; access blocked during the electrostatics expedition.",
+      "inspection": "Not acquired (access blocked, not bypassed). SS9.4; stands in: kumagai-oba",
+      "license": "Publisher copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "metadata-only",
+      "access_note": "Blocked 2026-11-29; see docs/research/expeditions/electrostatics-boundaries.md SS9/SS10 for stand-ins and triggers.",
+      "assets": []
+    },
+    {
+      "id": "electro-martyna-tuckerman",
+      "kind": "paper",
+      "title": "cluster/MT reaction field",
+      "authors": [
+        "Martyna, Tuckerman"
+      ],
+      "year": 1999,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Original derivation owed; access blocked during the electrostatics expedition.",
+      "inspection": "Not acquired (access blocked, not bypassed). SS9.4",
+      "license": "Publisher copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "metadata-only",
+      "access_note": "Blocked 2026-11-29; see docs/research/expeditions/electrostatics-boundaries.md SS9/SS10 for stand-ins and triggers.",
+      "assets": []
+    },
+    {
+      "id": "electro-umari-pasquarello",
+      "kind": "paper",
+      "title": "finite-field via Berry-phase polarization",
+      "authors": [
+        "Umari, Pasquarello"
+      ],
+      "year": 2002,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        4
+      ],
+      "purpose": "Original derivation owed; access blocked during the electrostatics expedition.",
+      "inspection": "Not acquired (access blocked, not bypassed). SS9.9; stands in: stengel-2009 constrained-D",
+      "license": "Publisher copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "metadata-only",
+      "access_note": "Blocked 2026-11-29; see docs/research/expeditions/electrostatics-boundaries.md SS9/SS10 for stand-ins and triggers.",
+      "assets": []
+    }
+  ]
+}
