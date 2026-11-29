@@ -633,13 +633,21 @@
         8
       ],
       "purpose": "Original PAW derivation and operator/energy definitions.",
-      "inspection": "Metadata/abstract only; full derivation unread.",
+      "inspection": "Metadata/abstract only; full derivation unread. Full text acquired 2026-11-29 (author-hosted WFU course copy) during the atomic-data/PAW expedition; deep reading is an explicit open item (docs/research/expeditions/atomic-data-paw.md SS14).",
       "license": "Publisher copyright; no open grant established.",
       "license_url": null,
       "version": null,
-      "acquisition_status": "metadata-only",
-      "access_note": "Publisher DOI fetch timed out; IBM author publication abstract identified. Later author PAW review acquired; original full text remains to acquire.",
-      "assets": []
+      "acquisition_status": "acquired-partial-rights",
+      "access_note": "Publisher DOI fetch timed out at campaign time; full text later obtained from author-hosted WFU course page (research copy; APS copyright retained). Recorded in expedition acquisition table with SHA-256.",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/blochl-1994-paw.pdf",
+          "url": "https://users.wfu.edu/natalie/s11phy752/lecturenote/BlochlPhysRevB.50.17953.pdf",
+          "sha256": "a74d1f7c884153880c8c98b36a354b0d3af1c20777231e33d6b7965ad86589f6",
+          "bytes": 5118150,
+          "format": "pdf"
+        }
+      ]
     },
     {
       "id": "ground-kresse-joubert",
@@ -663,7 +671,7 @@
       "license_url": null,
       "version": null,
       "acquisition_status": "metadata-only",
-      "access_note": "Publisher abstract read; page explicitly requires authorization for full content. No accessible author copy found in bounded search.",
+      "access_note": "Publisher abstract read; page explicitly requires authorization for full content. No accessible author copy found in bounded search. Re-checked 2026-11-29 during the PAW expedition: no legitimate open version found; access block stands.",
       "assets": []
     },
     {
@@ -1119,6 +1127,36 @@
           "sha256": "888983c44cca72a47c7245bd57a3d6bf35b40b51976ba25f7e9155086d5f6632",
           "bytes": 251,
           "format": "input"
+        }
+      ]
+    },
+    {
+      "id": "ground-atompaw",
+      "kind": "implementation-archive",
+      "title": "ATOMPAW 4.2.0.6 (atomic data generator for PAW)",
+      "authors": [
+        "Natalie Holzwarth et al."
+      ],
+      "year": null,
+      "canonical_url": "http://users.wfu.edu/natalie/papers/pwpaw/",
+      "doi": null,
+      "buckets": [
+        3
+      ],
+      "purpose": "Inert reference generator for PAW atomic datasets; assess dataset generation, positivity conditions and generator-version bugs recorded by JTH and the 2019 correction.",
+      "inspection": "Not inspected yet (kept inert); acquired 2026-11-29 during the atomic-data/PAW expedition. Expedition report carries the generator-version bug table (4.1.0.4 positivity condition; 4.2.0.4-4.2.0.6 bugs datasets inherit).",
+      "license": "GPL-3.0 (bundled COPYING)",
+      "license_url": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "version": "4.2.0.6",
+      "acquisition_status": "acquired-inert",
+      "access_note": "Official WFU download page; GitHub mirror github.com/atompaw/atompaw. Never built or run; quarantine only. Expedition terms assessment: suitable for quarantine; GPL-3.0 prevents adoption as project source.",
+      "assets": [
+        {
+          "path": "quarantine/references/ground-state/atompaw-4.2.0.6.tar.gz",
+          "url": "http://users.wfu.edu/natalie/papers/pwpaw/atompaw-4.2.0.6.tar.gz",
+          "sha256": "20dee459f96b06fa6cc1cacd1dad640b841203eda45fe0d9410fa8d70a5052b1",
+          "bytes": 8026379,
+          "format": "tar.gz"
         }
       ]
     }
