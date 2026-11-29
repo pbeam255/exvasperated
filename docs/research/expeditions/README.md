@@ -20,6 +20,7 @@ bytes and license; access blocks are recorded, never bypassed.
 | [numerical-primitives.md](numerical-primitives.md) | `exv-8lk.1` | 1 | Full FFT normalization-chain algebra (three factors never to substitute); Ô as solver metric with failure-semantics divergence; QE's live two-stage μ protocol as independent counterexample; 10 tests (T1–T10) and 7 library-case sketches (NP-1…NP-7) for exv-9lz |
 | [motion-sampling.md](motion-sampling.md) | `exv-8lk.9` | 9 | Integrator/thermostat/barostat math with per-scheme guarantees; the continuation-state table mapping every method's owned state onto the history design; NEB tangent-energies and metadynamics hill-list as state |
 | [nonlocal-exchange-dispersion.md](nonlocal-exchange-dispersion.md) | `exv-8lk.6` | 6 | EXX k-sampling taxonomy with per-code conventions; four-number Fock mixing record (HSE erratum two-omega structure); PAW erfc non-separability vs Yukawa; dispersion composition contract; dftd4 license corrected to LGPL-3.0-or-later |
+| [phonons-eph-transport.md](phonons-eph-transport.md) | `exv-8lk.11` | 11 | 2019 e-ph BTE erratum fully transcribed with downstream bindings; correction families with regimes and errata; transport ladder (RTA/iterative/LBTE/Wigner); zero-scattering and instability limits incl. the phono3py silent-repair hazard; phonopy/phono3py contracts |
 
 ## Cross-report integration notes
 
@@ -40,7 +41,7 @@ None.
 
 ## Remaining
 
-`exv-8lk.10` response/spectroscopy, `.11` phonons/e-ph/transport, `.12` localized/embedding,
+`exv-8lk.10` response/spectroscopy (in flight), `.12` localized/embedding,
 `.13` screening/correlation/excitations, `.14` time evolution, `.15` learned models.
 
 ## Cross-report errata propagated

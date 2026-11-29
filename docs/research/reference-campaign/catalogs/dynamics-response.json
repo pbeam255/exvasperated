@@ -1316,6 +1316,375 @@
           "format": "pdf"
         }
       ]
+    },
+    {
+      "id": "dynresp-zhou-soft-modes",
+      "kind": "paper",
+      "title": "Zhou, Lee, Bernardi — soft-mode e-ph hot carriers, PRL 121, 226603 (2018)",
+      "authors": [
+        "Zhou",
+        "Lee",
+        "Bernardi"
+      ],
+      "year": 2018,
+      "canonical_url": "https://arxiv.org/pdf/1806.05775v3",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive; © APS",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/zhou-2018-soft-modes.pdf",
+          "url": "https://arxiv.org/pdf/1806.05775v3",
+          "sha256": "7033a4d0668208f4cc7cb836323f2785663d58e78846f7769f2d5157f99fc67e",
+          "bytes": 2976642,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-togo-2023",
+      "kind": "paper",
+      "title": "Togo — implementation strategies in phonopy/phono3py, JPCM 35, 353001 (2023)",
+      "authors": [
+        "Togo"
+      ],
+      "year": 2023,
+      "canonical_url": "https://arxiv.org/pdf/2301.05784",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "CC BY 4.0 (IOP)",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/togo-2023-implementation-strategies.pdf",
+          "url": "https://arxiv.org/pdf/2301.05784",
+          "sha256": "f757d9f7811e67fc8a927d39d1093d6c43ad3559b37771f80945324780398f01",
+          "bytes": 1499859,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-simoncelli-wigner",
+      "kind": "paper",
+      "title": "Simoncelli, Marzari, Mauri — Wigner transport, PRX 12, 041011 (2022)",
+      "authors": [
+        "Simoncelli",
+        "Marzari",
+        "Mauri"
+      ],
+      "year": 2022,
+      "canonical_url": "https://arxiv.org/pdf/2112.06897v2",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "arXiv CC BY-NC-ND 4.0; PRX published CC BY 4.0",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/simoncelli-2022-wigner.pdf",
+          "url": "https://arxiv.org/pdf/2112.06897v2",
+          "sha256": "0ef09327cc9bd2302e600dbde2570da81a585ed06324d99379a877ea5826f5df",
+          "bytes": 8208930,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-simoncelli-unified",
+      "kind": "paper",
+      "title": "Simoncelli, Marzari, Mauri — unified theory of fidelity and thermal transport, Nat. Phys. 15, 809 (2019)",
+      "authors": [
+        "Simoncelli",
+        "Marzari",
+        "Mauri"
+      ],
+      "year": 2019,
+      "canonical_url": "https://arxiv.org/pdf/1901.01964",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive; © Springer Nature",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/simoncelli-2019-unified.pdf",
+          "url": "https://arxiv.org/pdf/1901.01964",
+          "sha256": "035536d507237526010ad086d3d37a5b503d10aa0cfe6348e4a49da4b7955e44",
+          "bytes": 3554653,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-sohier-2d-frohlich",
+      "kind": "paper",
+      "title": "Sohier, Calandra, Mauri — 2D Fröhlich e-ph, PRB 94, 085415 (2016)",
+      "authors": [
+        "Sohier",
+        "Calandra",
+        "Mauri"
+      ],
+      "year": 2016,
+      "canonical_url": "https://arxiv.org/pdf/1605.08207v2",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive; © APS",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/sohier-2016-2d-frohlich.pdf",
+          "url": "https://arxiv.org/pdf/1605.08207v2",
+          "sha256": "8875adfa97b1691191740114161efd93fb60804fecd5d78ff8b428a0f7700c7a",
+          "bytes": 404716,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-sohier-erratum",
+      "kind": "paper",
+      "title": "Sohier — erratum to PRB 94, 085415: PRB 96, 159904(E) (QE Born-charge/NLCC bug)",
+      "authors": [
+        "Sohier"
+      ],
+      "year": 2017,
+      "canonical_url": "https://iris.unitn.it/",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "Publisher/IR research copy; © APS",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/sohier-2017-2d-frohlich-erratum.pdf",
+          "url": "https://iris.unitn.it/",
+          "sha256": "1c1a7252596fb5dd4ef0149fa84d374317a5a3cfe8417252339e715f823f2a98",
+          "bytes": 42549,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-brunin-quadrupoles",
+      "kind": "paper",
+      "title": "Brunin et al. — quadrupoles beyond Fröhlich in phonon-limited mobility (2020)",
+      "authors": [
+        "Brunin et al."
+      ],
+      "year": 2020,
+      "canonical_url": "https://arxiv.org/pdf/2002.00628v2",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive; © APS",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/brunin-2020-quadrupoles.pdf",
+          "url": "https://arxiv.org/pdf/2002.00628v2",
+          "sha256": "b2f7e09b57943f4d36b47ee01e74ac0a206a7259a7785a7f74bbf58fab846bf0",
+          "bytes": 14121847,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-jhalani-gan",
+      "kind": "paper",
+      "title": "Jhalani et al. — dynamical quadrupoles and piezoelectric e-ph in GaN (2020)",
+      "authors": [
+        "Jhalani et al."
+      ],
+      "year": 2020,
+      "canonical_url": "https://arxiv.org/pdf/2002.08351",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive; © APS",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/jhalani-2020-gan-piezoelectric.pdf",
+          "url": "https://arxiv.org/pdf/2002.08351",
+          "sha256": "9c9ebd4086155547eda13a54f7b303c186b2ec0485412f2551b15f1771c85f13",
+          "bytes": 961608,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-lee-2d-longrange",
+      "kind": "paper",
+      "title": "Lee et al. — long-range e-ph in 2D and bulk with gauge-covariant quadrupoles (2022)",
+      "authors": [
+        "Lee et al."
+      ],
+      "year": 2022,
+      "canonical_url": "https://arxiv.org/pdf/2207.10190",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "arXiv license",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/lee-2022-2d-longrange-eph.pdf",
+          "url": "https://arxiv.org/pdf/2207.10190",
+          "sha256": "f20ade25717e1839a8e12afdf1c240d855c7553e206a9b4f10647d87aaaa2144",
+          "bytes": 3510216,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-lee-quadrupole-hall",
+      "kind": "paper",
+      "title": "Lee et al. — Hall mobilities and quadrupolar contributions (2022)",
+      "authors": [
+        "Lee et al."
+      ],
+      "year": 2022,
+      "canonical_url": "https://arxiv.org/pdf/2207.10187",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "arXiv license",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/lee-2022-gauge-quadrupole-hall.pdf",
+          "url": "https://arxiv.org/pdf/2207.10187",
+          "sha256": "e55edd68435220612d5e1a50987a55d5ef253a32479b2d8f6752086262ed6ccf",
+          "bytes": 1120758,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-royostengel-2d-ifc",
+      "kind": "paper",
+      "title": "Royo-Stengel — exact long-range dielectric screening in quasi-2D; IFCs to quadrupolar order (2021)",
+      "authors": [
+        "Royo-Stengel",
+        "Stengel"
+      ],
+      "year": 2021,
+      "canonical_url": "https://arxiv.org/pdf/2012.07961v2",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "arXiv license",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/royostengel-2021-2d-quadrupole-ifc.pdf",
+          "url": "https://arxiv.org/pdf/2012.07961v2",
+          "sha256": "bca4610f291b63c41b51f71529cb6eca2715448bb4e49bc0518bd627a501fbcc",
+          "bytes": 2584004,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-chaput-lbte",
+      "kind": "paper",
+      "title": "Chaput — direct solution of the linearized Boltzmann equation, PRL 110, 265506 (2013)",
+      "authors": [
+        "Chaput"
+      ],
+      "year": 2013,
+      "canonical_url": "https://arxiv.org/pdf/1303.4062",
+      "doi": null,
+      "buckets": [
+        11
+      ],
+      "purpose": "Phonons/e-ph/transport expedition (exv-8lk.11) acquisition; see docs/research/expeditions/phonons-eph-transport.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.11; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive; © APS",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/chaput-2013-lbte.pdf",
+          "url": "https://arxiv.org/pdf/1303.4062",
+          "sha256": "2ccac2b26a8759983ea5ac9eb8765590c26ccb1127d3ce4954198c69ae31ad98",
+          "bytes": 292195,
+          "format": "pdf"
+        }
+      ]
     }
   ]
 }
