@@ -21,6 +21,7 @@ For each operation, develop the following together:
 | Numerical method | Discretization, conditioning, approximations, stopping rules, precision and sources of error |
 | Interface | Inputs and results, units, representation, buffer ownership, layout, workspace, completion and failures |
 | Use with other routines | Call order, child sessions, trial and accepted values, history and requirements for continuation |
+| Stages | The enumerated stages at which the method can save, stop and expose results; name every stage that supports one of these but not the others, and who decides the current stage |
 | Tests | Independent cases, properties, adversarial inputs, reference comparisons and examples that expose errors |
 | Implementations | A clear reference implementation, optimized alternatives and the adapters each needs, where useful |
 
@@ -85,7 +86,14 @@ These are proposed tests. They have not been written or demonstrated red:
 | Meet allocation/copy limits | An operation exceeds its specified allocation or movement limit | Stay within the limit for the stated inputs |
 | Preserve saved state | Saving or branching changes old values or loses required data | Earlier points remain restorable under the stated storage assumptions |
 | Trigger required checks automatically | Work proceeds when a required check fails or never runs | Run the check at its trigger and handle failure |
-| Stop the review cycle | Automation launches another check after straggler fixes | Stop and await explicit operator approval |
+
+Every row above names a product-level check whose red demonstration is a failing
+test against real behavior. The review-cycle cap (tenet 10) is deliberately not
+a row here: no product code or automation exists for it, so it has no definable
+red today. If automation is ever built to orchestrate the review workflow, a
+launch of another check after straggler fixes must itself fail — that is its
+teeth test, defined when the automation exists. Until then the cap lives in
+[§5](#5-executable-development-workflow) as process.
 
 A compile-fail test must fail for the intended misuse, not an unrelated syntax
 or linker error. Runtime tests must assert actual behavior. Finding no tests,

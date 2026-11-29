@@ -204,6 +204,8 @@ redefines the ambition of broad VASP parity without researcher downgrades.
 | MPI concurrency | Initializing-thread communication | Proven need for additional progress/concurrency and a safe supported MPI mode |
 | Numerical/GPU implementations | Narrow adapters, FP64 baseline, no chosen compiler/library | Accuracy and end-to-end performance comparisons |
 | Cache reconstruction on resume | Family-specific decision | Demonstrated effects on finite-precision or physical continuation |
+| Result/inspection view API | Module-exposed named views carrying identity, versions, units/conventions and explicit absence; readers and writers use views only | Consumer workflow requirements and compatibility-writer needs |
+| Compatibility driver coverage | Shared drivers with profile-level defaults; unsupported requests rejected | Versioned oracle evidence that a VASP procedure cannot be expressed as selection and control of the shared drivers |
 | Native input/API details | Versioned TOML candidate and typed entry points in the selected language | Concrete user workflows and composed method requirements |
 | Compatibility baseline | Versioned 6.5.1 research anchor | User workflows, current public behavior and versioned oracle evidence |
 | OS/hardware floor | Linux-first development, secondary macOS port; deployment open | Actual deployment requirements and adoption needs |

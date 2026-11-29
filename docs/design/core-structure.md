@@ -57,6 +57,12 @@ becomes visible. Include it only where such uncertainty can occur. Calculation
 outcomes also need specific names: completing a requested time interval and
 meeting an SCF stopping criterion are different results.
 
+The submitter allocates an `operation_identity` — the driver or execution
+adapter — at submission, unique per attempt, and never reuses or reallocates it
+after failure or retry; recovery matches a retry against the same identity.
+This mirrors the entry-identity rule in
+[calculation-history.md §2](calculation-history.md#2-entries-and-payloads).
+
 The application selects a driver during setup. That driver is an ordinary loop
 calling calculation routines. Small, stable choices can be resolved at compile
 time; runtime choices can be resolved once per substantial operation. Specialize

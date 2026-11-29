@@ -63,7 +63,10 @@ real/complex scalars, coordinate conventions, host/device access, input versus
 mutable output views. Runtime sizes, cells and basis identities still need
 checked construction. Two arrays with equal dimensions are not necessarily in
 the same basis. Where lifetimes cannot express that relationship, operation entry
-compares a representation identifier and dimensions. This catches mismatched
+compares a representation identifier and dimensions. The owning module issues
+each representation identifier at construction; identifiers are never reused
+across reconstructions or recycled after a basis change, and the focused studies
+define what reconstruction does to identity. The comparison catches mismatched
 arrays; it does not establish that the calculation is accurate.
 
 Atomic units are the proposed internal convention for electronic calculations;

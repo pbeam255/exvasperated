@@ -96,9 +96,14 @@ run/
 ```
 
 Names are illustrative, not a final file-format specification. The summary is
-atomically replaced where the filesystem supports the required behavior. Progress
-is for observation; it is not replayed to reconstruct the calculation. A torn
-last progress record does not invalidate an earlier committed checkpoint.
+atomically replaced where the filesystem supports the required behavior. Under
+distributed execution the run's output owner is the sole writer of
+`progress.jsonl`, `run-summary.json` and `resolved-input.toml`, under the
+run-directory ownership protocol of
+[interfaces-and-compatibility.md](interfaces-and-compatibility.md#6-packaging-and-operational-usability);
+no other rank writes or rotates them. Progress is for observation; it is not
+replayed to reconstruct the calculation. A torn last progress record does not
+invalidate an earlier committed checkpoint.
 
 Each committed segment is immutable. Its index gives schema version, logical
 array descriptions and file membership; checksums detect incomplete/corrupt
@@ -189,23 +194,17 @@ unexpected failure can lose work since the previous committed checkpoint.
 2. It exposes an immutable snapshot view. Synchronous serialization holds that
    view until completion. Future asynchronous serialization must either own a
    separate snapshot or retain/freeze the referenced allocations until copied.
-3. Writers create a fresh temporary generation on the destination filesystem.
-   Array shapes, scalar encoding, logical layout and method stage are written
-   with the payload. No previously committed file is overwritten.
-4. Every writer closes successfully and performs the supported persistence steps.
-   Live-rank agreement confirms all required files succeeded; a partial generation
-   remains unpublished on failure.
-5. The coordinator writes and persists the index describing the complete files,
-   closes it, and persists directory entries inside the temporary generation
-   (including any nested directories). It then renames the temporary generation
-   to its final name and persists the parent directory where supported.
-   Visible publication is the final name plus a complete readable index and
-   matching payloads. Acknowledge a durable save only after the directory
-   persistence succeeds. Failure after rename begins may leave an uncertain
-   outcome; recovery checks the same entry identity before any retry.
-6. Only after durable publication may a branch-head hint be updated. Existing entries and
-   branches remain intact. Any later explicit pruning policy must retain all
-   dependencies of retained restore points and state which points it removes.
+3. Writers follow the canonical publication, acknowledgement and recovery
+   protocol of [calculation-history.md §5](calculation-history.md#5-publication-acknowledgement-and-recovery):
+   fresh payloads written, closed and persisted; a complete manifest with logical
+   coverage; publication under a final unique name through a qualified atomic
+   namespace operation; acknowledgement only after the durability operations
+   succeed; the branch-head hint refreshed last. For checkpoint and result
+   segments the payload containers are this run's checkpoint/result files and
+   the manifest is the segment index. No previously committed file is
+   overwritten at any point. Existing entries and branches remain intact; any
+   later explicit pruning policy must retain all dependencies of retained
+   restore points and state which points it removes.
 
 The generation sequence is allocated once by the calculation's output owner;
 writers must not collide. Same-filesystem rename and successful writes do not
@@ -235,6 +234,21 @@ and migration code. A migration is an explicit transformation with tests; it doe
 not merely relabel the version. If the physical/numerical meaning cannot be
 preserved, offer a documented initialization/import route instead of calling it
 resume. Native checkpoint schema and public result schema evolve separately.
+
+### Inspection views
+
+Calculation modules expose named inspection views over their current and
+recorded results; readers and writers consume views and never module internals.
+A view carries the producing calculation's identity (segment/entry identity),
+schema and semantic versions, the named quantities it exposes with their units
+and conventions, and explicit absence: an observable the method did not compute
+is reported absent, not zero. The owning module constructs the view at result
+publication; the storage layer persists payloads without interpreting them.
+`history inspect` returns a recorded point's view even when continuation from
+that point is impossible — inspectability and restorability are separate
+properties, decided by the method's continuation rules. The concrete view
+interface is an open decision; see
+[verification.md §6](verification.md#6-open-decisions-and-tradeoffs).
 
 Rank/device changes reconstruct execution resources and redistribute canonical
 logical arrays. Saved basis ordering, phases and method state must survive. A
