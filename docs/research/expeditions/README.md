@@ -14,6 +14,7 @@ bytes and license; access blocks are recorded, never bypassed.
 | [atomic-data-paw.md](atomic-data-paw.md) | `exv-8lk.3` | 3 | PAW re-derivation; 2010/2019 corrections; dataset-consumer contract; potpaw non-redistributable; ATOMPAW quarantined |
 | [xc-spin-orbital.md](xc-spin-orbital.md) | `exv-8lk.5` | 5 | Noncollinear XC taxonomy judged against exact gradient expansion; Libxc noncollinear absent through 7.1.2; errata chains |
 | [electrostatics-boundaries.md](electrostatics-boundaries.md) | `exv-8lk.4` | 4 | Ewald assembly proved η-invariant; scope map; boundary regimes; charged-cell/field families |
+| [stationary-electronic.md](stationary-electronic.md) | `exv-8lk.7` | 7 | SCF fixed-point/unified-mixer mathematics; two-residual structure; smearing non-monotonicity and non-unique μ; branch/continuation semantics |
 
 ## Cross-report integration notes
 
@@ -30,7 +31,6 @@ bytes and license; access blocks are recorded, never bypassed.
 
 ## In flight
 
-- `exv-8lk.7` stationary electronic calculations → `stationary-electronic.md` (expected)
 - `exv-8lk.8` forces, stress and derivatives → `forces-stress.md` (expected)
 
 ## Remaining
