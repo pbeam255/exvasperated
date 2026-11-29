@@ -51,10 +51,12 @@ for those blocks; what an entry means does not depend on that choice.
 The archive can be physically segmented and distributed across writer shards.
 It need not be one ever-growing file or funnel all arrays through one rank.
 Each published checkpoint generation and each committed result segment is a
-history entry; a checkpoint's generation number is that entry's append
-sequence. A checkpoint entry references payload blocks only inside its own
-checkpoint containers; cross-references between entry payloads, if ever
-allowed, must make export and pruning chase them explicitly.
+history entry; a checkpoint's generation number is that entry's append sequence
+within the checkpoint entry stream, each entry kind carrying its own sequence.
+Block references across entries are the shared-block baseline: a new entry
+references unchanged blocks again, including blocks written by entries it
+declares as dependencies rather than immediate parents, and export and pruning
+chase every recorded dependency (§6).
 
 | Entry content | Meaning |
 | --- | --- |

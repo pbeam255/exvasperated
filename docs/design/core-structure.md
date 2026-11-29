@@ -60,11 +60,10 @@ meeting an SCF stopping criterion are different results.
 The submitter allocates an `operation_identity` — the driver or execution
 adapter — at first submission. One logical operation holds one identity: every
 retry of that operation, including a retry after an uncertain outcome, carries
-the same identity, and no other operation ever holds it. This mirrors the
-entry-identity rule in
-[calculation-history.md §2](calculation-history.md#2-entries-and-payloads):
-identities are never reused for different contents and are reused for the same
-save.
+the same identity, and no other operation ever holds it. This mirrors the entry-identity rules in
+[calculation-history.md §2](calculation-history.md#2-entries-and-payloads) and
+§5: identities are never reused for different contents, and a retry of the
+same save reuses its identity (§5).
 
 The application selects a driver during setup. That driver is an ordinary loop
 calling calculation routines. Small, stable choices can be resolved at compile
@@ -128,8 +127,11 @@ interpret any output of a failed operation.
 
 If launch may have happened, recording a completion event fails, or completion
 cannot be confirmed, the adapter returns `Unconfirmed` and keeps the retained
-resources until it can safely tear down the execution context. It must not
-return them as reusable or release them before that teardown. An `Unconfirmed`
+resources until it can safely tear down the execution context. `Unconfirmed`
+is the device/MPI completion case of §2's `Uncertain(operation_identity)`:
+that alternative covers delivery/storage replies, this one covers work whose
+completion cannot be observed. The adapter must not
+return the retained resources as reusable or release them before that teardown. An `Unconfirmed`
 outcome does not by itself mark the execution context unusable: the context,
 and other streams' pending work, may be perfectly healthy. The driver chooses a
 method-defined action on `Unconfirmed`: abort, or — where the method's study
