@@ -19,7 +19,7 @@
       "license_url": "https://github.com/NVlabs/cuda-oxide/tree/ec4aa4797956534578a1af010f86252a0b6d8626",
       "version": "ec4aa4797956534578a1af010f86252a0b6d8626",
       "acquisition_status": "acquired",
-      "access_note": "Pinned source archive acquired; submodules and external dependencies are not included. No build or execution.",
+      "access_note": "Pinned source archive acquired; submodules and external dependencies are not included. No build or execution. EXV-8LK.16 2026-11-29: upstream repo renamed to NVIDIA/cuda-rust (v0.4.0, 2026-11-11, active); FP64 device math/shuffles/atomics documented full; FP64 warp reductions and device heap absent; host runtime (cuda-core/cuda-async crates) lives outside the archive on crates.io - exv-x34 evaluation must target those pinned crates. Toolchain coupling: pinned nightly, CUDA 13, LLVM 21, Linux-only.",
       "assets": [
         {
           "path": "quarantine/references/computation/cuda-oxide-ec4aa4797956.tar.gz",
@@ -348,7 +348,7 @@
       "authors": [
         "Victor Wen-zhe Yu",
         "Jonathan Moussa",
-        "Pavel K\u016fs",
+        "Pavel Kůs",
         "Andreas Marek",
         "Peter Messmer",
         "Mina Yoon",
@@ -665,6 +665,349 @@
           "sha256": "40cd7b48a5a33590424d668c00ba7a6848c3d3939d74a972cb14da47ad6ea3ae",
           "bytes": 318914,
           "format": "tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "computation-ase",
+      "kind": "implementation-archive",
+      "title": "ASE 3.30.0 source (PyPI sdist)",
+      "authors": [
+        "ASE developers"
+      ],
+      "year": "2026",
+      "canonical_url": "https://files.pythonhosted.org/",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Execution/compatibility expedition (exv-8lk.16): consumer/protocol reference, quarantined inert.",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per docs/research/expeditions/execution-compatibility.md.",
+      "license": "LGPL-2.1-or-later",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired-inert",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "quarantine/references/computation/ase-3.30.0.tar.gz",
+          "url": "https://files.pythonhosted.org/",
+          "sha256": "59e1b1e5aa208775a6eb845d4d163450015fa7390851f3e7b73dee020cd830ff",
+          "bytes": 2504858,
+          "format": "tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "computation-aiida-core",
+      "kind": "implementation-archive",
+      "title": "aiida-core v2.9.4 (GitHub release)",
+      "authors": [
+        "AiiDA team"
+      ],
+      "year": "2026",
+      "canonical_url": "https://github.com/aiidateam/aiida-core",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Execution/compatibility expedition (exv-8lk.16): consumer/protocol reference, quarantined inert.",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per docs/research/expeditions/execution-compatibility.md.",
+      "license": "MIT",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired-inert",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "quarantine/references/computation/aiida-core-v2.9.4.tar.gz",
+          "url": "https://github.com/aiidateam/aiida-core",
+          "sha256": "b0b0be0950f856e68a7e66fa264c9ea937d05f671fda3068751028a09d0acd68",
+          "bytes": 19274162,
+          "format": "tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "computation-aiida-vasp",
+      "kind": "implementation-archive",
+      "title": "aiida-vasp v5.1.0 (GitHub release)",
+      "authors": [
+        "aiida-vasp team"
+      ],
+      "year": "2026",
+      "canonical_url": "https://github.com/aiida-vasp/aiida-vasp",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Execution/compatibility expedition (exv-8lk.16): consumer/protocol reference, quarantined inert.",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per docs/research/expeditions/execution-compatibility.md.",
+      "license": "MIT",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired-inert",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "quarantine/references/computation/aiida-vasp-5.1.0.tar.gz",
+          "url": "https://github.com/aiida-vasp/aiida-vasp",
+          "sha256": "5bba49604d1377757dc9dc0772e400b4ee734154251ec1ff0317fef97f0525be",
+          "bytes": 14793038,
+          "format": "tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "computation-pymatgen-partial",
+      "kind": "implementation-archive",
+      "title": "pymatgen 2026.10.24 sdist (PARTIAL: no io/vasp subpackage)",
+      "authors": [
+        "Pymatgen team"
+      ],
+      "year": "2026",
+      "canonical_url": "https://files.pythonhosted.org/",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Execution/compatibility expedition (exv-8lk.16): consumer/protocol reference, quarantined inert.",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per docs/research/expeditions/execution-compatibility.md.",
+      "license": "MIT",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired-partial",
+      "access_note": "Partial sdist lacks io/vasp subpackage; recorded not bypassed.",
+      "assets": [
+        {
+          "path": "quarantine/references/computation/pymatgen-2026.10.24-partial.tar.gz",
+          "url": "https://files.pythonhosted.org/",
+          "sha256": "4a150905fe12e9f087e47647a6f18b898d778e21228c8233571f70e4803964f0",
+          "bytes": 782589,
+          "format": "tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "computation-ipi",
+      "kind": "implementation-archive",
+      "title": "i-PI main snapshot 2026-11-29 (socket protocol source of record)",
+      "authors": [
+        "i-PI developers"
+      ],
+      "year": "2026",
+      "canonical_url": "https://github.com/i-pi/i-pi",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Execution/compatibility expedition (exv-8lk.16): consumer/protocol reference, quarantined inert.",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per docs/research/expeditions/execution-compatibility.md.",
+      "license": "dual GPL/MIT",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired-inert",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "quarantine/references/computation/ipi-2026-11-29-main.tar.gz",
+          "url": "https://github.com/i-pi/i-pi",
+          "sha256": "fd3308b5adb44b907f141bc53b40f0ab52f4bd23ca47bf10a653bd85efc5c85e",
+          "bytes": 15417361,
+          "format": "tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "computation-hdf5-docs-snapshots",
+      "kind": "documentation",
+      "title": "HDF5 SWMR User's Guide and parallel/collective docs snapshots",
+      "authors": [
+        "The HDF Group"
+      ],
+      "year": null,
+      "canonical_url": "https://portal.hdfgroup.org/",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Public HDF5 documentation for parallel IO, SWMR and collective calls; the design's storage/SWMR rules cite these.",
+      "inspection": "Snapshots captured 2026-11-29 during exv-8lk.16; SWMR/parallel exclusivity finding used in the expedition report SS3.",
+      "license": "HDF5 documentation terms",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "quarantine/references/computation/hdf5-docs/hdf5-collective-calls.html",
+          "url": "https://portal.hdfgroup.org/",
+          "sha256": "a64aa4d84e46d37b05bc78c47e8ecb4efb2a24712abc282c0a09fb02487fe93e",
+          "bytes": 52567,
+          "format": "html"
+        },
+        {
+          "path": "quarantine/references/computation/hdf5-docs/hdf5-parallel-intro.html",
+          "url": "https://portal.hdfgroup.org/",
+          "sha256": "31d1f90a2fd3a5ea83392da492ff071b4d3979b43e9ad6e430b715bebcbcf828",
+          "bytes": 26686,
+          "format": "html"
+        },
+        {
+          "path": "quarantine/references/computation/hdf5-docs/hdf5-swmr-tn.html",
+          "url": "https://portal.hdfgroup.org/",
+          "sha256": "83e70f7aeef96f62fbb4e78fb59e92559f2a9a0bd4eb9f294350931f3f5fbb1f",
+          "bytes": 26868,
+          "format": "html"
+        },
+        {
+          "path": "quarantine/references/computation/hdf5-docs/hdf5-swmr-users-guide.pdf",
+          "url": "https://portal.hdfgroup.org/",
+          "sha256": "f7c18ee7005c670c2791233eefe902a2030cbc07cbcb9405cfde791141465035",
+          "bytes": 679853,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "computation-vasp-wiki-format-pages",
+      "kind": "documentation",
+      "title": "vasp.at wiki format-page snapshots (17 pages: POSCAR/CONTCAR/OUTCAR/WAVECAR/CHGCAR/CHG/XDATCAR/EIGENVAL/DOSCAR/OSZICAR/vasprun.xml/IBZKPT/PCDAT/STOPCAR/ISTART/ICHARG/restart cheat sheet)",
+      "authors": [
+        "VASP wiki (VASP Software GmbH)"
+      ],
+      "year": "2026",
+      "canonical_url": "https://www.vasp.at/wiki/",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "The public record for VASP file-format compatibility contracts; captured via action=raw with per-file hashes.",
+      "inspection": "Captured and read during exv-8lk.16; documented-vs-folklore boundary per the report SS1-SS2.",
+      "license": "GFDL-1.2 (wiki footer)",
+      "license_url": "https://www.vasp.at/wiki/index.php?title=VASP_Wiki:Copyrights",
+      "version": "current revisions 2026-11-29",
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-CHG.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "76dd30b115671e5e99703afe0a2717c2bc20f680900e6d733943ae1554249bca",
+          "bytes": 1053,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-CHGCAR.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "22f14253a5b45dddb84c735b1c361b8dcc952bbb0d241e6d2329d59b3baeff2d",
+          "bytes": 6139,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-CONTCAR.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "4207bde1bcf7378b0e14e666dbf9f66589381a06caeced85c876dce116a80ea7",
+          "bytes": 1982,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-DOSCAR.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "b78aefe1ba8a4646c8c68d77974e9fe0a680a40803d0fca559f43cacc1b948fd",
+          "bytes": 4626,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-EIGENVAL.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "b466be07ea9fa38e65797290dcb714e6ee0029ed1a2a2b52489bb3e2a56ac286",
+          "bytes": 854,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-IBZKPT.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "f93261cf59e744a3d2a9a40bb702ac75c0bfbc0e47250764121bb78220e21603",
+          "bytes": 636,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-ICHARG.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "d00710ad6a7577d3ed1683b4e4d1c8c6d4ac10ba343535a74bee65d45ff8e19c",
+          "bytes": 5654,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-ISTART.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "9931f57151f2de62f18964247738b771b2cbd14e495c489c4f74840c6c4b12f7",
+          "bytes": 4734,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-OSZICAR.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "85619c80f6783f39abb372250c201d57225ca4a20776e4c9da2f4e63a83de80c",
+          "bytes": 3188,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-OUTCAR.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "11adc217f18014ff3bd8fef2ff4b22ca3d955a9e0f48b49c4352f54f40b0c678",
+          "bytes": 3113,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-PCDAT.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "41e7b437064616abd84c1648f0e0ddcf7e7c278c32c51f6f95cb502cf7cb7042",
+          "bytes": 4675,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-POSCAR.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "6be14c011997c23aab1b47bf39f8071bfaf96be5b734c748dc744129f2cf437e",
+          "bytes": 19376,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-Restart_cheat_sheet.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "bb1cd122ee8935bfeff1fd9d1a2eeb7fe80868da2dcef018f6733c644840a0ac",
+          "bytes": 8347,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-STOPCAR.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "a55dc8b0292551779d3ba3943ec964b0dc2a74c01d7cbc9eb4d80af3d1880ff6",
+          "bytes": 454,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-WAVECAR.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "2e956e02c4cf183a0deddb603b8cff89503c28645d8b864ccd6ebcb2c3f7e1b6",
+          "bytes": 1436,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-XDATCAR.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "5386c2f98bf16cd5036cab38181335e7b0d455da429f36d95324e1dacd890955",
+          "bytes": 211,
+          "format": "wikitext"
+        },
+        {
+          "path": "quarantine/references/computation/wiki-format-pages/wiki-vasprun.xml.wikitext",
+          "url": "https://www.vasp.at/wiki/",
+          "sha256": "aec3edd7a3437df29e9785c814661525bb1e6534ba3e851e0f0cbf19a539cbd8",
+          "bytes": 15348,
+          "format": "wikitext"
         }
       ]
     }
