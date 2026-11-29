@@ -81,9 +81,10 @@ Use beads for work tracking: `bd ready --json`, `bd show <id> --json`,
 `bd update <id> --claim --json` and `bd close <id> --reason ... --json`.
 Keep research findings in documents and actionable work in beads.
 
-The installed beads version uses Dolt and does not provide `bd sync`.
-Use `bd export -o .beads/issues.jsonl` before committing to preserve issue state
-with the repository. The local database and runtime files stay ignored.
+The installed beads version stores issues in a local Dolt database and syncs
+through `refs/dolt/data` on the git remote; `.beads/issues.jsonl` is a passive
+export. Push the Dolt refs alongside the delivery commits (`bd dolt push`) so
+issue state reaches the remote. The local database and runtime files stay ignored.
 
 For changes to the inventory or partition, run
 `python3 scripts/inventory-vasp.py --check`. This checks reference identity and
