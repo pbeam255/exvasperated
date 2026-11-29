@@ -1581,6 +1581,90 @@
           "format": "pdf"
         }
       ]
+    },
+    {
+      "id": "ground-dossantos-fermi",
+      "kind": "paper",
+      "title": null,
+      "authors": null,
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/2212.07988",
+      "doi": null,
+      "buckets": [
+        7
+      ],
+      "purpose": "SCF expedition acquisition; see docs/research/expeditions/stationary-electronic.md",
+      "inspection": "Acquired and hash-verified during the stationary-electronic expedition 2026-11-29.",
+      "license": "arXiv non-exclusive license to distribute (per arXiv metadata practice; PDF itself carries no CC badge)",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/fermi-energy-smearing.pdf",
+          "url": "https://arxiv.org/pdf/2212.07988",
+          "sha256": "e9fc6736a069005b13539fa4b748a496d6d189120a9c6dfb01a4e6708f6132a5",
+          "bytes": 1685861,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-herbst-preconditioning",
+      "kind": "paper",
+      "title": null,
+      "authors": null,
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/2009.01665",
+      "doi": null,
+      "buckets": [
+        7
+      ],
+      "purpose": "SCF expedition acquisition; see docs/research/expeditions/stationary-electronic.md",
+      "inspection": "Acquired and hash-verified during the stationary-electronic expedition 2026-11-29.",
+      "license": "arXiv non-exclusive license to distribute",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/inhomogeneous-preconditioning.pdf",
+          "url": "https://arxiv.org/pdf/2009.01665",
+          "sha256": "4c713c06d2e6a685d6e9ee60902cfc1c9086a41821f606642b7e70c003e18dd6",
+          "bytes": 1881544,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-zhang-anderson",
+      "kind": "paper",
+      "title": null,
+      "authors": null,
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/1808.03971",
+      "doi": null,
+      "buckets": [
+        7
+      ],
+      "purpose": "SCF expedition acquisition; see docs/research/expeditions/stationary-electronic.md",
+      "inspection": "Acquired and hash-verified during the stationary-electronic expedition 2026-11-29.",
+      "license": "arXiv non-exclusive license to distribute",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/anderson-global.pdf",
+          "url": "https://arxiv.org/pdf/1808.03971",
+          "sha256": "605188a525ab30bb7cdd16dc80dd697cf876e2eb40a6c6ac4a9782c83a59d9f0",
+          "bytes": 890176,
+          "format": "pdf"
+        }
+      ]
     }
   ]
 }
