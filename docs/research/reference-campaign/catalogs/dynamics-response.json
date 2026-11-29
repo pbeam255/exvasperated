@@ -1032,6 +1032,290 @@
       "acquisition_status": "blocked",
       "access_note": "Official instructions require individual form/email submission for source access. No form submitted and no message sent. Public installation page archived as dynamics-perturbo-installation.",
       "assets": []
+    },
+    {
+      "id": "dynresp-dimer-method",
+      "kind": "paper",
+      "title": "Henkelman, Jónsson, JCP 111, 7010 (1999) — dimer method",
+      "authors": [
+        "Henkelman",
+        "Jónsson"
+      ],
+      "year": 1999,
+      "canonical_url": "https://henkelmanlab.org/pubs/henkelman99_7010.pdf",
+      "doi": null,
+      "buckets": [
+        9
+      ],
+      "purpose": "Motion/sampling expedition (exv-8lk.9) acquisition; see docs/research/expeditions/motion-sampling.md",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per the report's scope record (SS1, deep-read).",
+      "license": "AIP-copyright scan on author lab site; study copy",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/dimer-method.pdf",
+          "url": "https://henkelmanlab.org/pubs/henkelman99_7010.pdf",
+          "sha256": "81141a763fdb093225a8f89a03d6659dac86a6297b92c34b92177624ae3b8436",
+          "bytes": 862385,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-neb-improved-tangent",
+      "kind": "paper",
+      "title": "Henkelman, Jónsson — improved tangent NEB / CI-NEB, JCP 113, 9978 (2000)",
+      "authors": [
+        "Henkelman",
+        "Jónsson"
+      ],
+      "year": 2000,
+      "canonical_url": "https://henkelmanlab.org/pubs/henkelman00_9978.pdf",
+      "doi": null,
+      "buckets": [
+        9
+      ],
+      "purpose": "Motion/sampling expedition (exv-8lk.9) acquisition; see docs/research/expeditions/motion-sampling.md",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per the report's scope record (SS1, deep-read).",
+      "license": "same",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/neb-improved-tangent.pdf",
+          "url": "https://henkelmanlab.org/pubs/henkelman00_9978.pdf",
+          "sha256": "aaaf11605d2293f1d2a4b15d2ad67139bb0ad8065e81a769204ff65d75390244",
+          "bytes": 403733,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-jonsson-1998",
+      "kind": "paper",
+      "title": "Jónsson, Mills, Jacobsen — NEB chapter, World Scientific (1998)",
+      "authors": [
+        "Jónsson",
+        "Mills",
+        "Jacobsen"
+      ],
+      "year": 1998,
+      "canonical_url": "https://henkelmanlab.org/pubs/jonsson98_385.pdf",
+      "doi": null,
+      "buckets": [
+        9
+      ],
+      "purpose": "Motion/sampling expedition (exv-8lk.9) acquisition; see docs/research/expeditions/motion-sampling.md",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per the report's scope record (SS1, deep-read).",
+      "license": "same",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/jonsson-1998-neb-chapter.pdf",
+          "url": "https://henkelmanlab.org/pubs/jonsson98_385.pdf",
+          "sha256": "7bebfec839b76a07e2b511498e61c35205ef1a3ce221aeda85c92fa811ffabd9",
+          "bytes": 335505,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-mkt-chains",
+      "kind": "paper",
+      "title": "Martyna, Klein, Tuckerman — Nosé-Hoover chains, JCP 97, 2635 (1992)",
+      "authors": [
+        "Martyna",
+        "Klein",
+        "Tuckerman"
+      ],
+      "year": 1992,
+      "canonical_url": "https://www2.stat.duke.edu/~scs/Projects/REMD/NoseHooverChains1992.pdf",
+      "doi": null,
+      "buckets": [
+        9
+      ],
+      "purpose": "Motion/sampling expedition (exv-8lk.9) acquisition; see docs/research/expeditions/motion-sampling.md",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per the report's scope record (SS1, deep-read).",
+      "license": "Course-hosted scan; study copy",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/nose-hoover-chains.pdf",
+          "url": "https://www2.stat.duke.edu/~scs/Projects/REMD/NoseHooverChains1992.pdf",
+          "sha256": "e1606e2ef9bbb270d365430f3f4f75725311e03a83a801b5bc47fe19bb63d373",
+          "bytes": 1040843,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-shake",
+      "kind": "paper",
+      "title": "Ryckaert, Ciccotti, Berendsen — SHAKE, J. Comput. Phys. 23, 327 (1977)",
+      "authors": [
+        "Ryckaert",
+        "Ciccotti",
+        "Berendsen"
+      ],
+      "year": 1977,
+      "canonical_url": "http://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/Constraints/Shake1977.pdf",
+      "doi": null,
+      "buckets": [
+        9
+      ],
+      "purpose": "Motion/sampling expedition (exv-8lk.9) acquisition; see docs/research/expeditions/motion-sampling.md",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per the report's scope record (SS1, deep-read).",
+      "license": "Course-hosted scan; study copy",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/shake-1977.pdf",
+          "url": "http://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/Constraints/Shake1977.pdf",
+          "sha256": "2a24df1012bf2b64ddb0cb45c0db3fc5e68092fa1219401db8fd5639c0b85f79",
+          "bytes": 821039,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-rattle",
+      "kind": "paper",
+      "title": "Andersen — RATTLE, J. Comput. Phys. 52, 24 (1983)",
+      "authors": [
+        "Andersen"
+      ],
+      "year": 1983,
+      "canonical_url": "https://matsci.org/uploads/short-url/nKcViXGFFSVgEDvCfYhFnR0C2kS.pdf",
+      "doi": null,
+      "buckets": [
+        9
+      ],
+      "purpose": "Motion/sampling expedition (exv-8lk.9) acquisition; see docs/research/expeditions/motion-sampling.md",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per the report's scope record (SS1, deep-read).",
+      "license": "Forum mirror; provenance weaker, noted honestly",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/rattle-1983.pdf",
+          "url": "https://matsci.org/uploads/short-url/nKcViXGFFSVgEDvCfYhFnR0C2kS.pdf",
+          "sha256": "f23ee145ad7c126f35c4752c020b1f437e24a7627a68ee7af70ee2e6e19c7dcc",
+          "bytes": 627713,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-lm-geodesic",
+      "kind": "paper",
+      "title": "Leimkuhler, Matthews — constrained dynamics via geodesic flow, Proc. R. Soc. A 472 (2016)",
+      "authors": [
+        "Leimkuhler",
+        "Matthews"
+      ],
+      "year": 2016,
+      "canonical_url": "https://webhomes.maths.ed.ac.uk/~bleimkuh/papers/paper-078.pdf",
+      "doi": null,
+      "buckets": [
+        9
+      ],
+      "purpose": "Motion/sampling expedition (exv-8lk.9) acquisition; see docs/research/expeditions/motion-sampling.md",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per the report's scope record (SS1, deep-read).",
+      "license": "RSPA open-access; author copy",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/lm-geodesic-constraints.pdf",
+          "url": "https://webhomes.maths.ed.ac.uk/~bleimkuh/papers/paper-078.pdf",
+          "sha256": "ab15d3768a6f16bea708b4ca0a797854bbec5ee29c53af13fc4776088866860b",
+          "bytes": 845412,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-gle-pimd",
+      "kind": "paper",
+      "title": "Ceriotti, Parrinello, Markland, Manolopoulos — GLE + PIMD, JCP 133, 124104 (2010)",
+      "authors": [
+        "Ceriotti",
+        "Parrinello",
+        "Markland",
+        "Manolopoulos"
+      ],
+      "year": 2010,
+      "canonical_url": "https://arxiv.org/pdf/1009.1045",
+      "doi": null,
+      "buckets": [
+        9
+      ],
+      "purpose": "Motion/sampling expedition (exv-8lk.9) acquisition; see docs/research/expeditions/motion-sampling.md",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per the report's scope record (SS1, deep-read).",
+      "license": "arXiv non-exclusive license",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/gle-pimd.pdf",
+          "url": "https://arxiv.org/pdf/1009.1045",
+          "sha256": "4d1c5efd4d581d6bc70e7611a07bfb5d5338841e5e8934f284dfa520bb04402f",
+          "bytes": 818765,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-gle-alacarte",
+      "kind": "paper",
+      "title": "Ceriotti, Bussi, Parrinello — GLE à la carte (2012)",
+      "authors": [
+        "Ceriotti",
+        "Bussi",
+        "Parrinello"
+      ],
+      "year": 2012,
+      "canonical_url": "https://arxiv.org/pdf/1204.0822",
+      "doi": null,
+      "buckets": [
+        9
+      ],
+      "purpose": "Motion/sampling expedition (exv-8lk.9) acquisition; see docs/research/expeditions/motion-sampling.md",
+      "inspection": "Acquired 2026-11-29 and hash-verified; reading depth per the report's scope record (SS1, deep-read).",
+      "license": "arXiv non-exclusive license",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/gle-a-la-carte.pdf",
+          "url": "https://arxiv.org/pdf/1204.0822",
+          "sha256": "5780e6eb2825842994bf9f953a9c84fa4bc4f869b0bec9d419619f694ab1616a",
+          "bytes": 413182,
+          "format": "pdf"
+        }
+      ]
     }
   ]
 }
