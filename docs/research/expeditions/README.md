@@ -24,6 +24,8 @@ bytes and license; access blocks are recorded, never bypassed.
 | [response-spectroscopy.md](response-spectroscopy.md) | `exv-8lk.10` | 10 | DFPT structure and metallic/generalized-overlap extension verified across 3 implementations; PAW response reconstruction (SCF vs Pulay augmentation pair); polarization/finite-field first-hand; GIPAW in full; the response-composition handshake with explicit field lists |
 | [screening-correlation.md](screening-correlation.md) | `exv-8lk.13` | 13 | Screening chain with seven frequency families and the W-vs-Σ asymmetry; cRPA trilemma and spectral method; QP root policies pinned in code as teeth targets; BSE four-route comparison; 10 tests with red designs |
 | [localized-embedding.md](localized-embedding.md) | `exv-8lk.12` | 12 | Spread-functional mathematics with the gauge/minimum landscape; disentanglement and frozen-window algebra; interpolation through analytic second derivatives; populations as declared models with PAW reconstruction; DMET Schmidt bath; 13 tests |
+| [electronic-time-evolution.md](electronic-time-evolution.md) | `exv-8lk.14` | 14 | The two-histories question (XC memory makes TDKS a DDE); propagator families with invariants; VASP's TD machinery identified as BSE-amplitude propagation with no persisted history — coherent TDKS propagation is a capability gap; 14-row continuation-state table |
+| [learned-models.md](learned-models.md) | `exv-8lk.15` | 15 | Descriptor algebra unified via the design-space paper; cutoff smoothness per family with the cosine Hessian-discontinuity property; uncertainty calibration with three convergent studies; learned-provider continuation row; per-model licensing table |
 
 ## Cross-report integration notes
 
@@ -44,8 +46,10 @@ None.
 
 ## Remaining
 
-`exv-8lk.14` electronic time evolution (in flight),
-`.15` learned interatomic models (in flight).
+None. All 16 expeditions under `exv-8lk` are delivered; re-grounding is
+iterative — each report's open questions carry return triggers, and the
+design draft (0.3, pending a 0.4 revision absorbing the last six reports)
+is the continuing target.
 
 ## Cross-report errata propagated
 

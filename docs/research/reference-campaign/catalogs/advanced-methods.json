@@ -1396,6 +1396,110 @@
           "format": "pdf"
         }
       ]
+    },
+    {
+      "id": "adv-design-space-e3",
+      "kind": "paper",
+      "title": "Batatia et al. — the design space of E(3)-equivariant atom-centred interatomic potentials (Nat. Mach. Intell. 7, 56, 2025 preprint)",
+      "authors": [
+        "Batatia",
+        "Batzner",
+        "Kovács",
+        "Musaelian",
+        "Simm",
+        "Drautz",
+        "Ortner",
+        "Kozinsky",
+        "Csányi"
+      ],
+      "year": 2025,
+      "canonical_url": "https://arxiv.org/pdf/2205.06643",
+      "doi": null,
+      "buckets": [
+        15
+      ],
+      "purpose": "Learned-models expedition (exv-8lk.15) acquisition; see docs/research/expeditions/learned-models.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.15; reading depth per the report's scope record.",
+      "license": "arXiv preprint; VoR CC-licensed",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/advanced-methods/design-space-e3.pdf",
+          "url": "https://arxiv.org/pdf/2205.06643",
+          "sha256": "50dd938e81dd300ec706d682209dc45227c7aff5483108468422df5355b85569",
+          "bytes": 3821779,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "adv-gpr-uncertainty-eval",
+      "kind": "paper",
+      "title": "Holzenkamp et al. — evaluation of uncertainty estimations for GPR-based MLIPs (MLST 6, 045019, 2025 preprint)",
+      "authors": [
+        "Holzenkamp",
+        "Lyu",
+        "Kleinekathöfer",
+        "Zaspel"
+      ],
+      "year": 2025,
+      "canonical_url": "https://arxiv.org/pdf/2410.20398v2",
+      "doi": null,
+      "buckets": [
+        15
+      ],
+      "purpose": "Learned-models expedition (exv-8lk.15) acquisition; see docs/research/expeditions/learned-models.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.15; reading depth per the report's scope record.",
+      "license": "arXiv; VoR CC-BY 4.0",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/advanced-methods/gpr-uncertainty-eval-2410.20398.pdf",
+          "url": "https://arxiv.org/pdf/2410.20398v2",
+          "sha256": "1bd165f7e4495b2892a5537fe6d75a5186ee8cdc8caaef2230c043b1f8684bdf",
+          "bytes": 17126072,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "adv-uq-misspecification",
+      "kind": "paper",
+      "title": "Perez et al. — uncertainty quantification for misspecified MLIPs (npj Comput. Mater. 11, 2025 preprint)",
+      "authors": [
+        "Perez",
+        "Subramanyam",
+        "Maliyov",
+        "Swinburne"
+      ],
+      "year": 2025,
+      "canonical_url": "https://arxiv.org/pdf/2502.07104",
+      "doi": null,
+      "buckets": [
+        15
+      ],
+      "purpose": "Learned-models expedition (exv-8lk.15) acquisition; see docs/research/expeditions/learned-models.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.15; reading depth per the report's scope record.",
+      "license": "arXiv preprint; VoR open access",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/advanced-methods/uq-misspecification-2502.07104.pdf",
+          "url": "https://arxiv.org/pdf/2502.07104",
+          "sha256": "2984365dcf44706e4ba132d75db1f91eb6976e571983d8347b7654ddf0123b9f",
+          "bytes": 1657514,
+          "format": "pdf"
+        }
+      ]
     }
   ]
 }
