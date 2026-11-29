@@ -50,6 +50,11 @@ fields and references to immutable array blocks. HDF5 is a candidate container
 for those blocks; what an entry means does not depend on that choice.
 The archive can be physically segmented and distributed across writer shards.
 It need not be one ever-growing file or funnel all arrays through one rank.
+Each published checkpoint generation and each committed result segment is a
+history entry; a checkpoint's generation number is that entry's append
+sequence. A checkpoint entry references payload blocks only inside its own
+checkpoint containers; cross-references between entry payloads, if ever
+allowed, must make export and pruning chase them explicitly.
 
 | Entry content | Meaning |
 | --- | --- |
@@ -173,8 +178,14 @@ written.
 The initial implementation holds a read-only snapshot while serialization runs.
 This may pause the relevant driver. An asynchronous version must own an independent
 snapshot or freeze every referenced allocation until copied. Merely handing an IO
-worker pointers to solver memory that is still changing is insufficient. Each
-method exposes the named values and arrays to save through its own interface.
+worker pointers to solver memory that is still changing is insufficient. Under
+the [initializing-thread MPI rule](execution.md#2-distributed-bootstrap-and-control),
+asynchronous serialization must still execute its MPI-touching parts — including
+collective parallel HDF5 — on the MPI-initializing thread, in slices between
+driver boundaries; or the execution design must later explicitly request a
+stronger MPI thread level and qualify it. The synchronous baseline is
+unaffected. Each method exposes the named values and arrays to save through its
+own interface.
 
 The core passes those views to storage. Each method decides what history it needs
 and where it can pause. An intermediate stage can be saved for continuation only
@@ -184,9 +195,15 @@ Recording policy separately specifies observations and saved method states.
 Proposed controls select supported method boundaries and a cadence, with explicit
 initial/final/controlled-stop requests. A wall-time request waits for a supported
 boundary; it cannot guarantee a save before an arbitrarily close scheduler kill.
-Storage/memory estimates include snapshot buffers and pending writes. If a required
-save cannot complete, report failure and retain prior points. Changing requested
-cadence or dropping required fields to relieve pressure requires an explicit policy.
+Storage/memory estimates include snapshot buffers and pending writes.
+
+Each requested save is either **required** or **opportunistic**, chosen
+explicitly per run — no default is imposed here. Failure to complete a required
+save makes the run report failure and retains prior points. Failure of an
+opportunistic save is recorded with the resulting rewind gap and the run
+continues; if the gap grows past the requested minimum cadence, the final
+outcome reports it. Changing requested cadence or dropping required fields to
+relieve pressure requires an explicit policy either way.
 
 No workload or recording frequency has been selected here. Their IO cost and useful
 rewind granularity need measurement with actual method payloads.
@@ -216,7 +233,11 @@ Its rename documentation also describes an NFS case where a rename can take
 effect even though the caller receives an error. An error after publication starts
 can therefore leave an **uncertain save outcome**. Preserve the identity and
 inspect that exact entry during recovery; do not overwrite it or blindly allocate
-a second version of the same save. These are design consequences to qualify for
+a second version of the same save. A live retry carrying the same identity first
+inspects that identity: if the entry is published and valid, adopt it and proceed
+to acknowledgement; otherwise republish under the same identity. Recovery may
+append an attempt/outcome record reporting what it found; it does not touch
+saved values. These are design consequences to qualify for
 each supported filesystem, not a claim of portable durability from a filename.
 [fsync](https://man7.org/linux/man-pages/man2/fsync.2.html),
 [rename](https://man7.org/linux/man-pages/man2/rename.2.html).

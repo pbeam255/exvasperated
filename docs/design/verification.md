@@ -120,6 +120,15 @@ conventions and approximations. Derive cases that distinguish correct results
 from plausible wrong ones. Plan tests alongside each operation, including tests
 of routines used together.
 
+Composition is checked alongside the methods it composes. Each focused
+expedition defines, together with its per-method tests, the checks for every
+coupling its method declares supported: the stage schedule between coupled
+children, which component owns each piece of shared state during composition,
+restart of the composed method, and comparison of the composed run against the
+composition contract. Per-method tests alone do not discharge the composition
+requirement; this obligation lives with the method's study, not in a central
+table.
+
 The comparison set should combine:
 
 - Independently derived finite problems and analytic limiting cases.

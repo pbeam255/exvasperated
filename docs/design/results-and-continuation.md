@@ -244,11 +244,13 @@ schema and semantic versions, the named quantities it exposes with their units
 and conventions, and explicit absence: an observable the method did not compute
 is reported absent, not zero. The owning module constructs the view at result
 publication; the storage layer persists payloads without interpreting them.
-`history inspect` returns a recorded point's view even when continuation from
-that point is impossible — inspectability and restorability are separate
-properties, decided by the method's continuation rules. The concrete view
-interface is an open decision; see
-[verification.md §6](verification.md#6-open-decisions-and-tradeoffs).
+Inspection requires a decoder for the entry's method/schema versions; an entry
+the current build cannot decode reports that as the inspection error, distinct
+from continuation being unavailable. `history inspect` returns a recorded
+point's view even when continuation from that point is impossible —
+inspectability and restorability are separate properties, decided by the
+method's continuation rules. The concrete view interface is an open decision;
+see [verification.md §6](verification.md#6-open-decisions-and-tradeoffs).
 
 Rank/device changes reconstruct execution resources and redistribute canonical
 logical arrays. Saved basis ordering, phases and method state must survive. A
@@ -260,7 +262,10 @@ repartitioning; particular methods may initially restrict it.
 Atomic-data references include content identity and interpretation metadata.
 Portable runs can include an explicitly requested data package under its own
 terms; default output should not silently duplicate entire private data libraries.
-A resume must locate the required dataset. Using another dataset requires a
+A resume must locate the required dataset. It verifies the referenced dataset
+by content identity before use — a dataset replaced in place at the same path
+does not satisfy resume; the mismatch is an error requiring the method's
+defined conversion. Using another dataset requires a
 conversion defined for that method; matching the element name is insufficient.
 
 ## 6. Outputs, restart segments and external side effects

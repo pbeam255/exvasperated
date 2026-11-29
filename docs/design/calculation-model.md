@@ -133,7 +133,10 @@ has been found.
 4. A geometry/representation update reconstructs affected objects and applies
    the specifically selected orbital/density transfer, if any.
 5. The optimizer accepts or rejects according to its method. A rejected trial's
-   mutable history is not silently committed to the accepted state.
+   mutable history is not silently committed to the accepted state. The driver
+   retains the accepted configuration's child session separately from trial
+   sessions, and the method defines which session seeds the next trial's
+   electronic initialization.
 6. Completion includes any final electronic/basis evaluation specified by the
    method. Only then does the driver report its final quantities.
 
@@ -188,8 +191,12 @@ Even a quantity called a cache can affect finite-precision continuation if its
 recomputation differs. A method's checkpoint/reset study must decide whether
 reconstruction meets the particular continuation claim.
 
-Trial rollback also includes random streams, adaptive controls and external
-state when the selected algorithm requires it. If an external provider cannot
+Trial rollback also includes the child method's session state, random streams,
+adaptive controls and external state when the selected algorithm requires it.
+Mixer, extrapolation and solver history produced during a rejected trial are
+not committed to the accepted state's session; the method's study defines
+whether the driver retains the accepted session separately from trial sessions
+and which session seeds the next trial's initialization. If an external provider cannot
 restore or stage that data, the driver needs an alternative whose effect on the
 method is understood and justified, or it must reject the requested combination.
 Copying coordinates back is not a general rollback implementation.

@@ -52,7 +52,12 @@ calls**, including any parallel IO calls that invoke MPI internally. CPU workers
 perform local computation. Check the thread level actually supplied; request
 at least FUNNELED when workers exist. The reader study explains this constraint
 from the [MPI thread definitions](https://www.mpi-forum.org/docs/mpi-5.0/mpi50-report/node269.htm).
-A library called from another thread cannot assume FUNNELED is satisfied.
+A library called from another thread cannot assume FUNNELED is satisfied. When
+used as an embedded library, initialization negotiates the MPI thread level; a
+caller that cannot satisfy the documented initializing-thread rule receives an
+explicit initialization failure reporting the level actually supplied, and the
+library never silently proceeds to make MPI calls from threads that level does
+not permit.
 
 After bootstrap, the designated owner reads command/input metadata. It distributes
 a success/error result before peers enter dependent work. Device discovery and
@@ -90,6 +95,14 @@ recovery from hardware or MPI failures. The relevant constraints are documented 
 and [MPI error handling](https://www.mpi-forum.org/docs/mpi-4.1/mpi41-report/node252.htm).
 Fault-injection tests must include failures immediately before a collective and
 while other ranks are progressing; a final all-reduce is not a general remedy.
+
+A rank that suffers a local failure between agreement points must still reach
+every scheduled agreement point on the control path and report the failure
+there; it stops producing data. Any contribution it made to a shared quantity
+since its last valid agreement point is undefined. A method-supported recovery
+branch chosen after any rank reported failure must either recompute the
+affected shared quantities from a prior agreement point or reject recovery; it
+must not silently continue from shared values a failed rank contributed.
 
 ## 3. Execution plans and placement
 
@@ -201,10 +214,11 @@ see [interfaces](interfaces-and-compatibility.md).
 | Method reaches its specified stopping rule | Finish its required final evaluations and publish its outcome |
 | Iteration/time budget reached | Return method-specific partial outcome; do not call it converged |
 | User requests a stop | Reach a supported boundary if feasible, publish continuation if requested, mark interrupted |
-| Recoverable numerical breakdown | Driver may take only a defined, selected recovery branch; record what changed |
+| Recoverable numerical breakdown | Driver may take only a defined, selected recovery branch; record what changed. If any rank reported failure since the last agreement point, the branch must recompute affected shared quantities from that point or reject recovery |
 | Nonfinite/domain-invalid numerical result | Method reports the responsible operation; no generic clipping or silent repair |
 | Required output/checkpoint fails | Preserve prior committed data; overall operation reports output failure even if computation succeeded |
 | Optional human log fails | Report if possible; follow the declared optional-output policy |
+| Completion of a device/MPI operation cannot be confirmed | Driver receives `Unconfirmed` with retained resources; it aborts or takes a method-defined fresh-allocation retry. This alone does not make the execution context unusable |
 | Device context/MPI becomes unusable | Terminate affected job; preserve previously committed checkpoints |
 
 Bound the queue feeding observers. Required result output can slow the driver;

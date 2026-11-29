@@ -58,10 +58,13 @@ outcomes also need specific names: completing a requested time interval and
 meeting an SCF stopping criterion are different results.
 
 The submitter allocates an `operation_identity` — the driver or execution
-adapter — at submission, unique per attempt, and never reuses or reallocates it
-after failure or retry; recovery matches a retry against the same identity.
-This mirrors the entry-identity rule in
-[calculation-history.md §2](calculation-history.md#2-entries-and-payloads).
+adapter — at first submission. One logical operation holds one identity: every
+retry of that operation, including a retry after an uncertain outcome, carries
+the same identity, and no other operation ever holds it. This mirrors the
+entry-identity rule in
+[calculation-history.md §2](calculation-history.md#2-entries-and-payloads):
+identities are never reused for different contents and are reused for the same
+save.
 
 The application selects a driver during setup. That driver is an ordinary loop
 calling calculation routines. Small, stable choices can be resolved at compile
@@ -113,16 +116,28 @@ submit(inputs, destination, workspace, selected_operation)
 finish(pending)
     -> Completed(results, reusable_resources)
      | Failed(cause, resources_with_known_safe_disposition)
+     | Unconfirmed(cause, retained_resources)
 ```
 
 `NotSubmitted` means submission was rejected before work could use the buffers.
-Work that ran, even partly, follows the completion/failure path regardless of
-whether its buffers are now safe to release. If launch may have happened,
-recording a completion event fails, or completion cannot be confirmed,
-the adapter keeps the resources until it can safely tear down the execution
-context. It must not return them as reusable. The final API needs an explicit
-case for this; the sketch above is incomplete. Cancelling work or dropping a
-handle does not establish that a device or MPI operation has stopped using memory.
+Work that ran, even partly, follows one of the completion paths regardless of
+whether its buffers are now safe to release. After `Failed`, every output
+buffer's values are undefined regardless of memory reusability; "safe
+disposition" concerns storage reuse only, and the owning routine may not
+interpret any output of a failed operation.
+
+If launch may have happened, recording a completion event fails, or completion
+cannot be confirmed, the adapter returns `Unconfirmed` and keeps the retained
+resources until it can safely tear down the execution context. It must not
+return them as reusable or release them before that teardown. An `Unconfirmed`
+outcome does not by itself mark the execution context unusable: the context,
+and other streams' pending work, may be perfectly healthy. The driver chooses a
+method-defined action on `Unconfirmed`: abort, or — where the method's study
+defined that recovery — abandon the retained allocations unreleased, allocate
+fresh ones, and resubmit the operation, never touching the old bytes again.
+Which actions exist for a given operation is part of the method's specification.
+Cancelling work or dropping a handle does not establish that a device or MPI
+operation has stopped using memory.
 
 Read-only inputs can be shared, and routines can receive temporary views into
 existing arrays. Those arrays must stay alive for every use, including foreign

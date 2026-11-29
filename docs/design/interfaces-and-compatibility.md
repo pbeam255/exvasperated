@@ -207,6 +207,12 @@ Extensions supply specific parts of a calculation, with interfaces such as:
 | Bias or learned model | Algorithm state, acquisition/continuation semantics, requested observables |
 | External dynamics driver | Request/session identity, force-provider initialization and continuity assumptions |
 
+Every extension interface also specifies its failure, disconnect and
+stop-request outcomes: what happens when the extension reports an error,
+disappears mid-run, or asks the calculation to stop. The driver maps those
+outcomes to a stop request, a method failure or a rejection; the mapping is
+part of the extension's specified interface, not discovered at runtime.
+
 The method applies each returned contribution according to its rules. Extensions
 do not edit a shared mutable “additions” object. Missing derivatives are
 reported, not filled with zero. Specify the order in which extensions act; the order of package discovery cannot
