@@ -1010,6 +1010,232 @@
           "format": "wikitext"
         }
       ]
+    },
+    {
+      "id": "computation-pcg",
+      "kind": "paper",
+      "title": "PCG family of random number generators (technical report)",
+      "authors": [
+        "Melissa E. O'Neill"
+      ],
+      "year": 2014,
+      "canonical_url": "https://www.pcg-random.org/pdf/hmc-cs-2014-0905.pdf",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Numerical-primitives expedition (exv-8lk.1) acquisition; see docs/research/expeditions/numerical-primitives.md.",
+      "inspection": "Acquired 2026-11-29; RNG semantics used by the numerics report SS2/SS4.",
+      "license": "Freely distributed by the author; code Apache-2.0",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/computation/numerics/pcg-family-technical-report.pdf",
+          "url": "https://www.pcg-random.org/pdf/hmc-cs-2014-0905.pdf",
+          "sha256": "7e516ebe5de1a2c6d3ed16cc76e7b5cd5d501fbc7faeeb7bd7ff0cbc699ed7dd",
+          "bytes": 2326958,
+          "format": "pdf"
+        },
+        {
+          "path": "papers/exvasperated/computation/numerics/pcg-family-toms-v1.02.pdf",
+          "url": "https://www.pcg-random.org/pdf/toms-oneill-pcg-family-v1.02.pdf",
+          "sha256": "9108321965a69ca5e7ae947318fd06d51755498f1b1e5a4ba6d28de25f983abf",
+          "bytes": 3155621,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "computation-random123",
+      "kind": "paper",
+      "title": "Random123 counter-based RNGs (SC11)",
+      "authors": [
+        "John Salmon",
+        "Mark Moraes"
+      ],
+      "year": 2011,
+      "canonical_url": "http://www.thesalmons.org/john/random123/papers/random123sc11.pdf",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Numerical-primitives expedition (exv-8lk.1) acquisition; see docs/research/expeditions/numerical-primitives.md.",
+      "inspection": "Acquired 2026-11-29; counter-based RNG state/resume semantics.",
+      "license": "Free copy with permission noted on hosting page; ACM copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/computation/numerics/random123-sc11.pdf",
+          "url": "http://www.thesalmons.org/john/random123/papers/random123sc11.pdf",
+          "sha256": "841f68114b052f436a818680c90d685ce796e492a448a1064e939adefbe596c6",
+          "bytes": 280039,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "computation-thevenaz-interpolation",
+      "kind": "paper",
+      "title": "Thévenaz–Blu–Unser interpolation (TMI 2000)",
+      "authors": [
+        "Philippe Thévenaz",
+        "Philippe Blu",
+        "Michael Unser"
+      ],
+      "year": 2000,
+      "canonical_url": "https://bigwww.epfl.ch/publications/thevenaz0002.pdf",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Numerical-primitives expedition (exv-8lk.1) acquisition; see docs/research/expeditions/numerical-primitives.md.",
+      "inspection": "Acquired 2026-11-29; interpolation order vs derivative continuity.",
+      "license": "Author-copy open access; IEEE copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/computation/numerics/thevenaz00-tmi-full.pdf",
+          "url": "https://bigwww.epfl.ch/publications/thevenaz0002.pdf",
+          "sha256": "025866147ffec26b604647f6540d40c4dd2a253ffebc259fc261ff2ccbe21870",
+          "bytes": 1123262,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "computation-dlmf-sections",
+      "kind": "documentation",
+      "title": "DLMF section snapshots (§3.5, §10.54, §18.2; version 1.2.8, 2026-09-15)",
+      "authors": [
+        "NIST"
+      ],
+      "year": 2026,
+      "canonical_url": "https://dlmf.nist.gov/",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Numerical-primitives expedition (exv-8lk.1) acquisition; see docs/research/expeditions/numerical-primitives.md.",
+      "inspection": "Acquired 2026-11-29; special-function recurrences and quadrature identities.",
+      "license": "NIST work, public domain",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/computation/numerics/dlmf-3.5.html",
+          "url": "https://dlmf.nist.gov/3.5",
+          "sha256": "1032a0f964eacede3797c0b7456d15e5d88e2904b77f97e65bfd11efbfc2a5dd",
+          "bytes": 751454,
+          "format": "html"
+        },
+        {
+          "path": "papers/exvasperated/computation/numerics/dlmf-10.54.html",
+          "url": "https://dlmf.nist.gov/10.54",
+          "sha256": "b8834f0545ffc4862efa0a37cdbf0b1e3018c0f4099bc3475faf679a3b04a174",
+          "bytes": 76389,
+          "format": "html"
+        },
+        {
+          "path": "papers/exvasperated/computation/numerics/dlmf-18.2.html",
+          "url": "https://dlmf.nist.gov/18.2",
+          "sha256": "3ca153a31fe36beff4ae055f8f0a73ea2aab677ea3d4b68c43dcddd638db4ece",
+          "bytes": 686176,
+          "format": "html"
+        }
+      ]
+    },
+    {
+      "id": "computation-fftw-conventions",
+      "kind": "documentation",
+      "title": "FFTW manual convention pages (DFT definition; real-data packing)",
+      "authors": [
+        "Matteo Frigo",
+        "Steven Johnson"
+      ],
+      "year": null,
+      "canonical_url": "https://fftw.org/fftw3_doc/",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Numerical-primitives expedition (exv-8lk.1) acquisition; see docs/research/expeditions/numerical-primitives.md.",
+      "inspection": "Acquired 2026-11-29; normalization/packing conventions for the numerics report SS2.",
+      "license": "GNU FDL",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/computation/numerics/fftw3-doc-dft-definition.html",
+          "url": "https://fftw.org/fftw3_doc/The-1d-Discrete-Fourier-Transform-_0028DFT_0029.html",
+          "sha256": "afc2c47aa62ed491dd9c52f0f0345b683e9ce7fc216d438a3a3a5c4ae6cceb9d",
+          "bytes": 4620,
+          "format": "html"
+        },
+        {
+          "path": "papers/exvasperated/computation/numerics/fftw3-doc-real-one-d.html",
+          "url": "https://fftw.org/fftw3_doc/One_002dDimensional-DFTs-of-Real-Data.html",
+          "sha256": "86663b1d773a1f05de4fdb8393d98962b4871b37cf730a3083247b6cc537ede0",
+          "bytes": 9675,
+          "format": "html"
+        },
+        {
+          "path": "papers/exvasperated/computation/numerics/fftw3-doc-real-multi.html",
+          "url": "https://fftw.org/fftw3_doc/Multi_002dDimensional-DFTs-of-Real-Data.html",
+          "sha256": "3358350994841e17dff6e6a9edf94b5687ebca282ce52a7fbf38920ca0d707fa",
+          "bytes": 8719,
+          "format": "html"
+        }
+      ]
+    },
+    {
+      "id": "computation-lapack-lug-gsep",
+      "kind": "documentation",
+      "title": "LAPACK Users Guide: generalized symmetric-definite eigensolver pages",
+      "authors": [
+        "Anderson et al. (LAPACK team)"
+      ],
+      "year": null,
+      "canonical_url": "https://www.netlib.org/lapack/lug/",
+      "doi": null,
+      "buckets": [
+        1
+      ],
+      "purpose": "Numerical-primitives expedition (exv-8lk.1) acquisition; see docs/research/expeditions/numerical-primitives.md.",
+      "inspection": "Acquired 2026-11-29; GSEP conditioning/driver structure for the metrics analysis.",
+      "license": "Freely available (netlib)",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/computation/numerics/lapack-lug-generalized.html",
+          "url": "https://www.netlib.org/lapack/lug/node34.html",
+          "sha256": "a7f86e4af75c116c8c35b39bcb3fe8076ca44696f8e571c0d54dedab80aed5a9",
+          "bytes": 6860,
+          "format": "html"
+        },
+        {
+          "path": "papers/exvasperated/computation/numerics/lapack-lug-driver-table.html",
+          "url": "https://www.netlib.org/lapack/lug/node35.html",
+          "sha256": "5fd702c3d19ac51bf7ecf134c95d6d8dac485e33db143acf4f32e808dfe235dd",
+          "bytes": 15571,
+          "format": "html"
+        }
+      ]
     }
   ]
 }

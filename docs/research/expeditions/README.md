@@ -17,6 +17,7 @@ bytes and license; access blocks are recorded, never bypassed.
 | [stationary-electronic.md](stationary-electronic.md) | `exv-8lk.7` | 7 | SCF fixed-point/unified-mixer mathematics; two-residual structure; smearing non-monotonicity and non-unique μ; branch/continuation semantics |
 | [forces-stress.md](forces-stress.md) | `exv-8lk.8` | 8 | HF/Pulay inventory with fixed-N_PW basis policy; NM stress second-hand with ABINIT erratum + citation fix; nine consistency classes; FD/AD oracle analysis; RPA/MP2 forces separate class |
 | [execution-compatibility.md](execution-compatibility.md) | `exv-8lk.16` | 1 | Consumer inventory with documented-vs-folklore boundary (WAVECAR byte layout non-public); design-claims-vs-reality findings; HDF5 parallel/thread-safe exclusivity; cuda-oxide evidence structured for exv-x34 |
+| [numerical-primitives.md](numerical-primitives.md) | `exv-8lk.1` | 1 | Full FFT normalization-chain algebra (three factors never to substitute); Ô as solver metric with failure-semantics divergence; QE's live two-stage μ protocol as independent counterexample; 10 tests (T1–T10) and 7 library-case sketches (NP-1…NP-7) for exv-9lz |
 
 ## Cross-report integration notes
 
@@ -37,7 +38,7 @@ None.
 
 ## Remaining
 
-`exv-8lk.1` numerics (in flight), `.6` nonlocal exchange/dispersion, `.9` motion/sampling,
+`exv-8lk.6` nonlocal exchange/dispersion, `.9` motion/sampling,
 `.10` response/spectroscopy, `.11` phonons/e-ph/transport, `.12` localized/embedding,
 `.13` screening/correlation/excitations, `.14` time evolution, `.15` learned models,
 `.16` execution/compatibility interfaces.
