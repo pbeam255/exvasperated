@@ -58,7 +58,25 @@ candidate for the lifecycle/checkpoint/collective protocols; select tooling when
 implementing the model. Most protocols currently have plain notation and
 transition tables. The [history refinement](calculation-history.md#7-bounded-protocol-exploration)
 adds a small exhaustive Python transition-system exploration for publication and
-recovery. MPI/lifecycle models remain unimplemented; Quint has not been run.
+recovery. The collective-phase model (below) extends the same Python approach;
+Quint has not been run — the tooling question stays open, and the Python models
+make no claim Quint could not exceed.
+
+**Collective-phase model** (`models/collective_phases.py`, 2026-11-29). A
+bounded exhaustive transition-system exploration over three ranks and two
+scheduled agreement points, with failure injection on every rank at every
+step, rank loss, and the recovery actions of execution.md §2. Its checks:
+conforming runs (guarded phase-close, recompute-only recovery) violate
+nothing over ~48k explored states; a broken variant that closes a phase with
+only some ranks entered is flagged with exactly the partial-entry class; a
+silent-recovery variant is flagged with exactly the
+silent-recovery-on-contaminated-state class; and the failed-rank rule is
+demonstrated red (silent recovery on a reported failure is flagged) then
+green (recompute-from-agreement clears the contaminated mark) by direct
+construction. The lifecycle sketch walks Bootstrap → … → Finish/Failed with
+published checkpoints preserved on every path. The model checks ordering and
+state obligations; it does not simulate MPI transport, timing or arithmetic,
+and its deadlock-absence statement is bounded coverage, not a proof.
 
 | Property | Precise intended statement | Necessary scope/assumptions |
 | --- | --- | --- |
