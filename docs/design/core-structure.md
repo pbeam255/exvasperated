@@ -1,6 +1,6 @@
 # Core structure, interfaces and memory
 
-Part of [design draft 0.2](README.md). This describes the proposed components,
+Part of [design draft 0.3](README.md). This describes the proposed components,
 what data they keep, and how they call each other. Language, package boundaries
 and deployment remain open. The tests described here have not been implemented.
 
@@ -173,6 +173,17 @@ arenas, rings and other layouts from access patterns and measurements. A ring
 fits some workloads; overwriting it must never silently discard required history.
 Padding, duplicated small data or packing can improve total throughput. Measure
 their total cost.
+
+In Fourier-domain layout, three distinct factors recur and must never be
+substituted for one another: the transform's 1/N normalization (which the
+unnormalized-library convention leaves entirely to consumers), the
+volume/measure factor that converts grid sums to integrals, and the
+conjugate-pair packing factor 2 that reconstructs the partner of a stored
+half-spectrum coefficient — with the Nyquist and G=0 modes counted once
+(the numerical-primitives expedition grounds this against FFTW's documented
+conventions and three independent implementations). A round-trip test through
+packed storage with the FFT-applied kinetic operator catches every
+substitution class.
 
 Budget peak simultaneous memory: trial and accepted states, child workspaces,
 communication buffers and snapshots may all coexist. Limit work in flight and

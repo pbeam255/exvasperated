@@ -1,6 +1,6 @@
 # Interfaces, compatibility and delivery
 
-Part of [design draft 0.2](README.md). Researchers should be able to switch without
+Part of [design draft 0.3](README.md). Researchers should be able to switch without
 changing how they prepare calculations, run jobs or use the results. Native and
 compatibility interfaces call the same engine. The tests must cover the methods
 and workflows people actually use.
@@ -144,6 +144,18 @@ proprietary undocumented string that cannot be supported under this boundary,
 record the precise compatibility gap and seek a public interface route; do not
 quietly claim that workflow works. Numeric legacy binary formats require their
 own format/variant research and independently implemented tests.
+
+The compatibility risk register, made concrete by the
+[execution/compatibility expedition](../research/expeditions/execution-compatibility.md):
+WAVECAR's public documentation covers logical contents only — no byte layout is
+public, so a WAVECAR writer cannot be built from public documents alone and
+wavefunction-file compatibility stays behind its own research gate; OUTCAR has
+no grammar beyond what consumers scrape (whitespace-sensitive text fragments
+are the de facto contract, a pinning hazard for consumer versions); the
+6.5.1-era restart surface includes the LH5/vaspwave.h5 HDF5 path, which a
+profile must recognize; and ASE's `ase-sort.dat` sidecar is an undocumented
+filesystem contract some workflows depend on. Each item above is a named
+compatibility obligation, not an assumption.
 
 User-supplied atomic data and private oracle files remain runtime inputs. They
 are not shipped with the engine or copied into public regression fixtures. The

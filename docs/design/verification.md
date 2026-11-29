@@ -1,6 +1,6 @@
 # Verification and completion of the design
 
-Part of [design draft 0.2](README.md). These are proposed requirements and tests;
+Part of [design draft 0.3](README.md). These are proposed requirements and tests;
 no engine has passed them. Reading source, reasoning about a design, running tests
 and comparing a physical model with experiment answer different questions.
 

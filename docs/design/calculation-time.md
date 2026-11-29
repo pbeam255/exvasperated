@@ -1,6 +1,6 @@
 # Positions, iterations and time
 
-Part of [design draft 0.2](README.md). This explains what the loops advance and
+Part of [design draft 0.3](README.md). This explains what the loops advance and
 why a single `step` or `time` field would hide important differences. The examples
 explain the proposed interfaces; they do not select an integrator or settle the
 detailed design of any numerical subsystem.

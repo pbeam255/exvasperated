@@ -185,7 +185,11 @@ the [initializing-thread MPI rule](execution.md#2-distributed-bootstrap-and-cont
 asynchronous serialization must still execute its MPI-touching parts — including
 collective parallel HDF5 — on the MPI-initializing thread, in slices between
 driver boundaries; or the execution design must later explicitly request a
-stronger MPI thread level and qualify it. The synchronous baseline is
+stronger MPI thread level and qualify it. HDF5's own build documentation
+states its parallel and thread-safe builds are mutually exclusive, so under
+the initializing-thread rule parallel HDF5 checkpointing is single-threaded
+IO work owned by that thread — a real throughput cost the storage
+qualification must measure, not hide. The synchronous baseline is
 unaffected. Each method exposes the named values and arrays to save through its
 own interface.
 

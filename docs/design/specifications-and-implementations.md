@@ -1,6 +1,6 @@
 # Specifications, implementations and verification work
 
-Part of [design draft 0.2](README.md). The specifications and tests may be larger
+Part of [design draft 0.3](README.md). The specifications and tests may be larger
 than the numerical code they describe. They are central to the project. This
 proposal leaves implementation languages open.
 

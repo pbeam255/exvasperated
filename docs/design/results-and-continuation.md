@@ -1,6 +1,6 @@
 # Results, persistence and continuation
 
-Part of [design draft 0.2](README.md). Saved results must say what was calculated.
+Part of [design draft 0.3](README.md). Saved results must say what was calculated.
 Continuing a calculation also requires the values and history its method needs;
 a readable file alone is not enough. [Calculation history](calculation-history.md)
 describes entries and branches, and distinguishes a save visible to readers from
@@ -246,7 +246,11 @@ is reported absent, not zero. The owning module constructs the view at result
 publication; the storage layer persists payloads without interpreting them.
 Inspection requires a decoder for the entry's method/schema versions; an entry
 the current build cannot decode reports that as the inspection error, distinct
-from continuation being unavailable. `history inspect` returns a recorded
+from continuation being unavailable. Within a decodable entry, per-quantity
+availability is gated on the in-file schema/feature datasets actually present —
+the pattern py4vasp uses against VASP's own HDF5 output: a view exposes what
+its producing code wrote, not what a later build would have written.
+`history inspect` returns a recorded
 point's view even when continuation from that point is impossible —
 inspectability and restorability are separate properties, decided by the
 method's continuation rules. The concrete view interface is an open decision;

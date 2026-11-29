@@ -1,11 +1,22 @@
 # Exvasperated: overarching design draft
 
-**Draft 0.2 — 2026-09-25.** This proposal draws on the
+**Draft 0.3 — 2026-11-29.** This proposal draws on the
 [core reading](../research/core-design-study.md),
-[broad reference campaign](../research/reference-campaign/README.md) and
-[initial source studies](../research/first-pass/README.md). The engine is not yet
-implemented. Each calculation subsystem still needs a focused study before its
-detailed design and implementation.
+[broad reference campaign](../research/reference-campaign/README.md),
+[initial source studies](../research/first-pass/README.md) and the
+[focused expedition reports](../research/expeditions/README.md). The engine is
+not yet implemented. Each calculation subsystem still needs a focused study
+before its detailed design and implementation.
+
+Draft 0.3 revisions (from the first eight expedition reports, tracked as
+`exvasperated-3xx`): HDF5 parallel/thread-safe build exclusivity priced into
+the FUNNELED parallel-IO rule; inspection views adopt version-gated
+availability; the compatibility risk register made concrete (WAVECAR byte
+layout non-public, OUTCAR consumer-scraping grammar, LH5/vaspwave.h5 surface,
+ASE sort sidecar); non-monotone-smearing chemical-potential guard; Ewald
+parameter and truncated-kernel stress-consistency obligations; basis policy
+as part of the derivative; solver-metric failure must refuse or report; the
+FFT three-factor rule; XC domain guard sharpened.
 
 The draft covers component interfaces, data types, memory, calculation history
 and testing. Linux is the primary development platform. Deployment, storage and

@@ -1,6 +1,6 @@
 # Calculation model and composition
 
-Part of [design draft 0.2](README.md). This describes how to prepare a calculation,
+Part of [design draft 0.3](README.md). This describes how to prepare a calculation,
 what data it keeps, and how its routines work together. The routines themselves
 remain outlines. See the sources in the [reading study](../research/core-design-study.md).
 
@@ -123,6 +123,21 @@ those distinctions in its summary and exit behavior. Meeting a stopping rule doe
 not establish that the physical model is appropriate or that a preferred state
 has been found.
 
+Convergence claims decompose into distinct residuals, and the reporting names
+which were tested: an energy change, an eigenvalue change, a charge-density
+change and a force change support different claims and none substitutes for
+another (the stationary-electronic expedition grounds this against VASP's own
+documented residual columns). Occupations are a declared model choice:
+smearing family and width, the chemical-potential determination protocol, and
+the free-energy quantity reported (internal, Mermin free energy, or a declared
+σ→0 extrapolation) are all explicit inputs with method-defined behavior. For
+non-monotone smearing families, chemical-potential roots are demonstrably
+non-unique and plain bisection can return a wrong one; the determination
+protocol must detect and report multiplicity (or use a declared two-stage
+protocol), never silently accept a root. Entropy contributions carry the same
+derivative obligations as the energy: a force or stress consistent with the
+internal energy alone is not consistent with the reported free energy.
+
 ### Example: cell relaxation
 
 1. The relaxation driver constructs the selected electronic problem for its
@@ -190,6 +205,20 @@ interact. The core makes no universal classification that authorizes deletion.
 Even a quantity called a cache can affect finite-precision continuation if its
 recomputation differs. A method's checkpoint/reset study must decide whether
 reconstruction meets the particular continuation claim.
+
+Derivative consistency is part of the operation contract, not a post-check.
+The basis policy is part of the derivative: a cutoff/basis-set choice frozen
+across a cell change contributes a Pulay-class term, and a force or stress
+computed with a different basis policy than the reported energy is a different
+result, not an approximation to it. The Ewald parameter and any truncated
+Coulomb kernel are inputs whose strain derivatives enter the stress: treat
+them as explicit inputs with documented selection rules, and share the
+truncation factor between energy and stress contributions so the cancellation
+is two-sided. When a solver metric (a generalized overlap operator) is too
+ill-conditioned to reduce, refuse or report the failure — never silently
+continue with an absorbed or skipped orthonormalization. XC density arguments
+are domain-checked: a negative density argument is undefined physics, and
+silent zero-return is a defect, not a remedy.
 
 Trial rollback also includes the child method's session state, random streams,
 adaptive controls and external state when the selected algorithm requires it.

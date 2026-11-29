@@ -1,6 +1,6 @@
 # Execution, lifecycle and resource ownership
 
-Part of [design draft 0.2](README.md). The core executes researcher-selected
+Part of [design draft 0.3](README.md). The core executes researcher-selected
 procedures on CPU and NVIDIA, with AMD later. It does not select a physical branch
 or substitute another calculation method in response to a runtime problem.
 
