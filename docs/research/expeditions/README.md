@@ -22,6 +22,7 @@ bytes and license; access blocks are recorded, never bypassed.
 | [nonlocal-exchange-dispersion.md](nonlocal-exchange-dispersion.md) | `exv-8lk.6` | 6 | EXX k-sampling taxonomy with per-code conventions; four-number Fock mixing record (HSE erratum two-omega structure); PAW erfc non-separability vs Yukawa; dispersion composition contract; dftd4 license corrected to LGPL-3.0-or-later |
 | [phonons-eph-transport.md](phonons-eph-transport.md) | `exv-8lk.11` | 11 | 2019 e-ph BTE erratum fully transcribed with downstream bindings; correction families with regimes and errata; transport ladder (RTA/iterative/LBTE/Wigner); zero-scattering and instability limits incl. the phono3py silent-repair hazard; phonopy/phono3py contracts |
 | [response-spectroscopy.md](response-spectroscopy.md) | `exv-8lk.10` | 10 | DFPT structure and metallic/generalized-overlap extension verified across 3 implementations; PAW response reconstruction (SCF vs Pulay augmentation pair); polarization/finite-field first-hand; GIPAW in full; the response-composition handshake with explicit field lists |
+| [screening-correlation.md](screening-correlation.md) | `exv-8lk.13` | 13 | Screening chain with seven frequency families and the W-vs-Σ asymmetry; cRPA trilemma and spectral method; QP root policies pinned in code as teeth targets; BSE four-route comparison; 10 tests with red designs |
 
 ## Cross-report integration notes
 
@@ -42,7 +43,7 @@ None.
 
 ## Remaining
 
-`exv-8lk.12` localized/embedding, `.13` screening/correlation/excitations,
+`exv-8lk.12` localized/embedding (in flight),
 `.14` time evolution, `.15` learned models.
 
 ## Cross-report errata propagated

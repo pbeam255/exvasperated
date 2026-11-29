@@ -1163,6 +1163,172 @@
           "format": "tar.gz"
         }
       ]
+    },
+    {
+      "id": "adv-sasioglu-crpa",
+      "kind": "paper",
+      "title": "Şaşıoğlu, Friedrich, Blügel — effective Coulomb interactions in transition metals from constrained RPA, PRB 83, 121101(R) (2011)",
+      "authors": [
+        "Şaşıoğlu",
+        "Friedrich",
+        "Blügel"
+      ],
+      "year": 2011,
+      "canonical_url": "https://arxiv.org/pdf/1103.5593",
+      "doi": null,
+      "buckets": [
+        13
+      ],
+      "purpose": "Screening/correlation expedition (exv-8lk.13) acquisition; see docs/research/expeditions/screening-correlation.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.13; reading depth per the report's scope record.",
+      "license": "arXiv nonexclusive deposit; APS copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/advanced-methods/exp13-1103.5593.pdf",
+          "url": "https://arxiv.org/pdf/1103.5593",
+          "sha256": "efe10e10326f13b6c6e354d91c4aea51697a84b8bbeed656d729d9d2fb8fb5d8",
+          "bytes": 210227,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "adv-liu-cubic-gw",
+      "kind": "paper",
+      "title": "Liu, Kaltak, Klimeš, Kresse — cubic scaling GW, PRB 94, 165109 (2016)",
+      "authors": [
+        "Liu",
+        "Kaltak",
+        "Klimeš",
+        "Kresse"
+      ],
+      "year": 2016,
+      "canonical_url": "https://arxiv.org/pdf/1607.02859",
+      "doi": null,
+      "buckets": [
+        13
+      ],
+      "purpose": "Screening/correlation expedition (exv-8lk.13) acquisition; see docs/research/expeditions/screening-correlation.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.13; reading depth per the report's scope record.",
+      "license": "arXiv nonexclusive deposit; APS copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/advanced-methods/exp13-1607.02859.pdf",
+          "url": "https://arxiv.org/pdf/1607.02859",
+          "sha256": "74463a1d64b66568bb9550b1db367f9d9b54762722eaa47dcf0cafb90522c75f",
+          "bytes": 905223,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "adv-klimes-predictive-gw",
+      "kind": "paper",
+      "title": "Klimeš, Kaltak, Kresse — predictive GW calculations using plane waves and pseudopotentials, PRB 90, 075125 (2014)",
+      "authors": [
+        "Klimeš",
+        "Kaltak",
+        "Kresse"
+      ],
+      "year": 2014,
+      "canonical_url": "https://arxiv.org/pdf/1404.3101",
+      "doi": null,
+      "buckets": [
+        13
+      ],
+      "purpose": "Screening/correlation expedition (exv-8lk.13) acquisition; see docs/research/expeditions/screening-correlation.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.13; reading depth per the report's scope record.",
+      "license": "arXiv nonexclusive deposit; APS copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/advanced-methods/exp13-1404.3101.pdf",
+          "url": "https://arxiv.org/pdf/1404.3101",
+          "sha256": "e7c32697a8c39dceb0e2c90c5201f935bec3b4823ae0bcfe7b39f5c60db3bd8f",
+          "bytes": 300176,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "adv-grumet-scgw",
+      "kind": "paper",
+      "title": "Grumet, Liu, Kaltak, Klimeš, Kresse — beyond the quasiparticle approximation: fully self-consistent GW, PRB 98, 155143 (2018)",
+      "authors": [
+        "Grumet",
+        "Liu",
+        "Kaltak",
+        "Klimeš",
+        "Kresse"
+      ],
+      "year": 2018,
+      "canonical_url": "https://arxiv.org/pdf/1808.07686",
+      "doi": null,
+      "buckets": [
+        13
+      ],
+      "purpose": "Screening/correlation expedition (exv-8lk.13) acquisition; see docs/research/expeditions/screening-correlation.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.13; reading depth per the report's scope record.",
+      "license": "arXiv nonexclusive deposit; APS copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/advanced-methods/exp13-1808.07686.pdf",
+          "url": "https://arxiv.org/pdf/1808.07686",
+          "sha256": "0ab1b879672be3d5a9412b09465ed2100faecc13b5d8001ba1f9e868675b78ed",
+          "bytes": 571591,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "adv-kaltak-spectral-crpa",
+      "kind": "paper",
+      "title": "Kaltak et al. — constrained RPA: the spectral method, PRB 112, 245102 (2025)",
+      "authors": [
+        "Kaltak",
+        "Hampel",
+        "Schlipf",
+        "Reddy",
+        "Kim",
+        "Kresse"
+      ],
+      "year": 2025,
+      "canonical_url": "https://arxiv.org/pdf/2508.15368",
+      "doi": null,
+      "buckets": [
+        13
+      ],
+      "purpose": "Screening/correlation expedition (exv-8lk.13) acquisition; see docs/research/expeditions/screening-correlation.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.13; reading depth per the report's scope record.",
+      "license": "arXiv nonexclusive deposit; APS copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/advanced-methods/exp13-2508.15368.pdf",
+          "url": "https://arxiv.org/pdf/2508.15368",
+          "sha256": "7c9cfb2a886a41fd0568fa0d25b408f0febab487fb8bd5bd4f499958475c851a",
+          "bytes": 655929,
+          "format": "pdf"
+        }
+      ]
     }
   ]
 }
