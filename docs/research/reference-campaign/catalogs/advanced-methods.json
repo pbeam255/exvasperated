@@ -1084,7 +1084,7 @@
       "license_url": null,
       "version": "Published article",
       "acquisition_status": "metadata-only",
-      "access_note": "Publisher PDF endpoint returned non-PDF subscription content; publisher landing page and author institutional record identify restricted access. No legitimate open full text found in bounded search.",
+      "access_note": "Publisher PDF endpoint returned non-PDF subscription content; publisher landing page and author institutional record identify restricted access. No legitimate open full text found in bounded search. EXV-8LK.12 2026-11-29: title correction — the DOI 10.1007/BF00549096 title is \"Bonded-atom fragments for describing molecular charge densities\" (not \"retrosynthetic reactions\"). Still closed; bot-blocked OA lineage papers (MDPI scaled-Hirshfeld, IUCrJ HAR) recorded.",
       "assets": []
     },
     {
@@ -1326,6 +1326,73 @@
           "url": "https://arxiv.org/pdf/2508.15368",
           "sha256": "7c9cfb2a886a41fd0568fa0d25b408f0febab487fb8bd5bd4f499958475c851a",
           "bytes": 655929,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "adv-yates-interpolation",
+      "kind": "paper",
+      "title": "Yates, Wang, Vanderbilt, Souza — spectral and Fermi surface properties from Wannier interpolation, PRB 75, 195121 (2007)",
+      "authors": [
+        "Yates",
+        "Wang",
+        "Vanderbilt",
+        "Souza"
+      ],
+      "year": 2007,
+      "canonical_url": "https://arxiv.org/pdf/cond-mat/0702554v1",
+      "doi": null,
+      "buckets": [
+        12
+      ],
+      "purpose": "Localized/embedding expedition (exv-8lk.12) acquisition; see docs/research/expeditions/localized-embedding.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.12; reading depth per the report's scope record.",
+      "license": "arXiv nonexclusive deposit; author-deposited full text",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/advanced-methods/yates-interpolation.pdf",
+          "url": "https://arxiv.org/pdf/cond-mat/0702554v1",
+          "sha256": "784dcccaa5bd2c0b6cf49b5911c0d0add6a18c402a769d314d6d3d9d7ca297c9",
+          "bytes": 620820,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "adv-slwf-marianetti",
+      "kind": "paper",
+      "title": "Wang, Lazar, Park, Millis, Marianetti — selectively localized Wannier functions, PRB 90, 165125 (2014)",
+      "authors": [
+        "Wang",
+        "Lazar",
+        "Park",
+        "Millis",
+        "Marianetti"
+      ],
+      "year": 2014,
+      "canonical_url": "https://www.chrismarianetti.org/static/publications/prb_90_165125_2014_wang.pdf",
+      "doi": null,
+      "buckets": [
+        12
+      ],
+      "purpose": "Localized/embedding expedition (exv-8lk.12) acquisition; see docs/research/expeditions/localized-embedding.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.12; reading depth per the report's scope record.",
+      "license": "APS copyright; author-hosted research copy",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/advanced-methods/slwf-marianetti.pdf",
+          "url": "https://www.chrismarianetti.org/static/publications/prb_90_165125_2014_wang.pdf",
+          "sha256": "073def692af58a4e10488db4b018a8a4f7e8148e016e7b9b93049e6dd0be167a",
+          "bytes": 1413137,
           "format": "pdf"
         }
       ]

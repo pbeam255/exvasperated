@@ -23,6 +23,7 @@ bytes and license; access blocks are recorded, never bypassed.
 | [phonons-eph-transport.md](phonons-eph-transport.md) | `exv-8lk.11` | 11 | 2019 e-ph BTE erratum fully transcribed with downstream bindings; correction families with regimes and errata; transport ladder (RTA/iterative/LBTE/Wigner); zero-scattering and instability limits incl. the phono3py silent-repair hazard; phonopy/phono3py contracts |
 | [response-spectroscopy.md](response-spectroscopy.md) | `exv-8lk.10` | 10 | DFPT structure and metallic/generalized-overlap extension verified across 3 implementations; PAW response reconstruction (SCF vs Pulay augmentation pair); polarization/finite-field first-hand; GIPAW in full; the response-composition handshake with explicit field lists |
 | [screening-correlation.md](screening-correlation.md) | `exv-8lk.13` | 13 | Screening chain with seven frequency families and the W-vs-Σ asymmetry; cRPA trilemma and spectral method; QP root policies pinned in code as teeth targets; BSE four-route comparison; 10 tests with red designs |
+| [localized-embedding.md](localized-embedding.md) | `exv-8lk.12` | 12 | Spread-functional mathematics with the gauge/minimum landscape; disentanglement and frozen-window algebra; interpolation through analytic second derivatives; populations as declared models with PAW reconstruction; DMET Schmidt bath; 13 tests |
 
 ## Cross-report integration notes
 
@@ -43,8 +44,8 @@ None.
 
 ## Remaining
 
-`exv-8lk.12` localized/embedding (in flight),
-`.14` time evolution, `.15` learned models.
+`exv-8lk.14` electronic time evolution (in flight),
+`.15` learned interatomic models (in flight).
 
 ## Cross-report errata propagated
 
