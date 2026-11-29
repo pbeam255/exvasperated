@@ -2,5 +2,6 @@
   "database": "dolt",
   "backend": "dolt",
   "dolt_mode": "server",
-  "dolt_database": "exv"
+  "dolt_database": "exv",
+  "project_id": "374cd382-9b0b-453e-baa6-e5534a781a11"
 }
