@@ -1034,11 +1034,11 @@
       ],
       "purpose": "Independent atomic-charge-dependent dispersion implementation and analytic derivative comparison candidate.",
       "inspection": "README, COPYING/LESSER, CITATION; dispersion wrapper and model module introductions. Parameter tables and kernels not audited.",
-      "license": "LGPL-3.0-or-later in selected source SPDX headers; COPYING.LESSER and COPYING inspected.",
+      "license": "LGPL-3.0-or-later",
       "license_url": "https://github.com/dftd4/dftd4/blob/82fbaf41724ab9a3c0a38ddc978ad0c38c4659b4/COPYING.LESSER",
       "version": "82fbaf41724ab9a3c0a38ddc978ad0c38c4659b4",
       "acquisition_status": "acquired",
-      "access_note": "Pinned inert upstream source archive acquired for research. External dependencies and submodule contents are not guaranteed present. No build, install, execution or adoption performed.",
+      "access_note": "Pinned inert upstream source archive acquired for research. External dependencies and submodule contents are not guaranteed present. No build, install, execution or adoption performed. EXV-8LK.6 2026-11-29: license corrected to LGPL-3.0-or-later (SPDX headers, meson and Python metadata agree) - earlier Apache-2.0 assumption was wrong. Adoption consequence: Apache-2.0 codebase cannot link dftd4 source; consuming it as an external generator/tool retains its terms.",
       "assets": [
         {
           "path": "quarantine/references/ground-state/dftd4-82fbaf41724ab9a3c0a38ddc978ad0c38c4659b4.tar.gz",
@@ -1662,6 +1662,314 @@
           "url": "https://arxiv.org/pdf/1808.03971",
           "sha256": "605188a525ab30bb7cdd16dc80dd697cf876e2eb40a6c6ac4a9782c83a59d9f0",
           "bytes": 890176,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-ts-2009",
+      "kind": "paper",
+      "title": "Accurate Molecular Van der Waals Interactions from Ground-State Electron Density and Free-Atom Reference Data",
+      "authors": "Tkatchenko, Scheffler",
+      "year": null,
+      "canonical_url": "https://pure.mpg.de/rest/items/item_736291_4/component/file_736290/content",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "APS copyright, author-version copy hosted open by MPG.PuRe",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/ts-2009.pdf",
+          "url": "https://pure.mpg.de/rest/items/item_736291_4/component/file_736290/content",
+          "sha256": "a920b855bb56859f9dbcf75373372aef0c8b24668e523c277c18529ee88afc85",
+          "bytes": 364846,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-mbd-2012",
+      "kind": "paper",
+      "title": "Accurate and Efficient Method for Many-Body van der Waals Interactions",
+      "authors": "Tkatchenko, DiStasio, Car, Scheffler",
+      "year": null,
+      "canonical_url": "https://pure.mpg.de/rest/items/item_1501386/component/file_1504291/content",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "CC-BY-3.0 per MPG.PuRe record; APS copyright on published version",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/mbd-2012.pdf",
+          "url": "https://pure.mpg.de/rest/items/item_1501386/component/file_1504291/content",
+          "sha256": "56d36979580ba6888baf35283d80bd69d91fae8b0b75852dd5eede0a31b2f7d5",
+          "bytes": 497675,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-dion-vdWDF",
+      "kind": "paper",
+      "title": "Van der Waals Density Functional for General Geometries",
+      "authors": "Dion, Rydberg, Schröder, Langreth, Lundqvist",
+      "year": null,
+      "canonical_url": "https://fy.chalmers.se/~schroder/Papers/prl_dion04.pdf",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "APS copyright; author-hosted copy for reading. Erratum PRL 95, 109902 (2005) exists (tracked on the authors' vdW-DF page); erratum text not acquired.",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/vdw-df-dion2004.pdf",
+          "url": "https://fy.chalmers.se/~schroder/Papers/prl_dion04.pdf",
+          "sha256": "44020b861303df044ff655b7788846c3d34a64e8d3ae56949f81757bb0ebc336",
+          "bytes": 112415,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-heyd-thesis",
+      "kind": "paper",
+      "title": "Screened Coulomb Hybrid Density Functionals (PhD thesis)",
+      "authors": "Jochen Heyd (Rice University, 2004)",
+      "year": null,
+      "canonical_url": "https://scuseria.rice.edu/preprints/J_Heyd_Thesis.pdf",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "thesis, author-hosted; read for derivation, not redistributed",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/heyd-thesis-2004.pdf",
+          "url": "https://scuseria.rice.edu/preprints/J_Heyd_Thesis.pdf",
+          "sha256": "b3e9bcab5b97617d6f18a9303d8203d3233320afe25ce8fe50c049a935c3c20b",
+          "bytes": 469728,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-vdW-DF2",
+      "kind": "paper",
+      "title": "A Higher-Accuracy van der Waals Density Functional (vdW-DF2)",
+      "authors": "Lee, Murray, Kong, Lundqvist, Langreth",
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/1003.5255v2",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive license (preprint); published version APS",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/vdw-df2-2010.pdf",
+          "url": "https://arxiv.org/pdf/1003.5255v2",
+          "sha256": "fe279b53f87d0195b3c1bf834d57366028d74fb3e6d8ffb264b3205a5e0c7c61",
+          "bytes": 819544,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-broqvist-hse",
+      "kind": "paper",
+      "title": "Hybrid-functional calculations with plane-wave basis sets: Effect of singularity correction on total energies, energy eigenvalues, and defect energy levels",
+      "authors": "Broqvist, Alkauskas, Pasquarello",
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/0909.1648v1",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive license; published version APS. Erratum PRB 81, 039903 (2010) corrects Fig. 7 (data mishandling); erratum text read via APS search record only",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/exx-singularity-broqvist2009.pdf",
+          "url": "https://arxiv.org/pdf/0909.1648v1",
+          "sha256": "edb75d2a49800f314a19a0a986ca1638090d7bd5626fc6cb4d5e940848719de5",
+          "bytes": 333081,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-wstc",
+      "kind": "paper",
+      "title": "Regularization of the Coulomb singularity in exact exchange by Wigner-Seitz truncated interactions",
+      "authors": "Sundararaman, Arias",
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/1302.6204v2",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive license; published version APS",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/exx-wstc-sundararaman2013.pdf",
+          "url": "https://arxiv.org/pdf/1302.6204v2",
+          "sha256": "d3e13cc3d99a8e4461a4d066b42c3cb267937c622f3d43269adf3794167523cf",
+          "bytes": 598719,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-yang-rappe",
+      "kind": "paper",
+      "title": "Hybrid functional pseudopotentials",
+      "authors": "Yang, Tan, Rappe",
+      "year": null,
+      "canonical_url": "https://bpb-us-w2.wpmucdn.com/web.sas.upenn.edu/dist/c/190/files/2019/10/Yang18p085130.pdf",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "APS copyright; institution-hosted copy",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/hybrid-pseudopotentials-yang2018.pdf",
+          "url": "https://bpb-us-w2.wpmucdn.com/web.sas.upenn.edu/dist/c/190/files/2019/10/Yang18p085130.pdf",
+          "sha256": "2ffaf85aad1157321644ab7368f33052f204481af84b0f3097d2159f7a5066e0",
+          "bytes": 203949,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-vv10",
+      "kind": "paper",
+      "title": "Nonlocal van der Waals density functional: The simpler the better (VV10)",
+      "authors": "Vydrov, Van Voorhis",
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/1009.1421v2",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive license; published version AIP",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/vv10-2010.pdf",
+          "url": "https://arxiv.org/pdf/1009.1421v2",
+          "sha256": "411d7834c52a5cc8fe478e309b24d324d3fea7cf92d2fbc750edd4006bbe8ff0",
+          "bytes": 318938,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-lin-2018",
+      "kind": "paper",
+      "title": "Fast hybrid density-functional computations using plane-wave basis sets",
+      "authors": "Lin (with coauthors per arXiv record)",
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/1801.09263",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive license",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/fast-hybrid-planewave-lin2018.pdf",
+          "url": "https://arxiv.org/pdf/1801.09263",
+          "sha256": "f42b116de3397fd8d8a0ff33ff9c6e1259211c5a7ad21a5fef598e41e9283a4b",
+          "bytes": 779406,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "ground-romansoler-nlc",
+      "kind": "paper",
+      "title": "Efficient Implementation of a van der Waals Density Functional: Application to Double-Wall Carbon Nanotubes",
+      "authors": "Román-Pérez, Soler",
+      "year": null,
+      "canonical_url": "https://arxiv.org/pdf/0812.0244v1",
+      "doi": null,
+      "buckets": [
+        6
+      ],
+      "purpose": "Nonlocal exchange/dispersion expedition (exv-8lk.6) acquisition; see docs/research/expeditions/nonlocal-exchange-dispersion.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.6; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive license; published version APS",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/ground-state/vdwdf-fft-romanperez2009.pdf",
+          "url": "https://arxiv.org/pdf/0812.0244v1",
+          "sha256": "63ba8716ab73048b7e6842bd57b61c3c8274eb43b07843cf68a8a659aae38ffc",
+          "bytes": 136278,
           "format": "pdf"
         }
       ]
