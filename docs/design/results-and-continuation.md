@@ -1,6 +1,6 @@
 # Results, persistence and continuation
 
-Part of [design draft 0.3](README.md). Saved results must say what was calculated.
+Part of [design draft 0.4](README.md). Saved results must say what was calculated.
 Continuing a calculation also requires the values and history its method needs;
 a readable file alone is not enough. [Calculation history](calculation-history.md)
 describes entries and branches, and distinguishes a save visible to readers from

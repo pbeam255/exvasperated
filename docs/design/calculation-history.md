@@ -209,7 +209,14 @@ save makes the run report failure and retains prior points. Failure of an
 opportunistic save is recorded with the resulting rewind gap and the run
 continues; if the gap grows past the requested minimum cadence, the final
 outcome reports it. Changing requested cadence or dropping required fields to
-relieve pressure requires an explicit policy either way.
+relieve pressure requires an explicit policy either way. What each method
+family must own is enumerated method-side: the motion/sampling expedition's
+continuation-state table (thermostat chain and auxiliary state, energy
+accumulators, RNG draw sequences, hill lists, image energies) and the
+electronic-time-evolution expedition's table (gauge, mixed channels, the
+physical-memory buffer behind any XC memory functional, propagator identity
+and extrapolation window) are the standing inputs to this policy; a method
+whose study cannot fill its rows is not yet specified.
 
 No workload or recording frequency has been selected here. Their IO cost and useful
 rewind granularity need measurement with actual method payloads.

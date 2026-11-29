@@ -1,6 +1,6 @@
 # Positions, iterations and time
 
-Part of [design draft 0.3](README.md). This explains what the loops advance and
+Part of [design draft 0.4](README.md). This explains what the loops advance and
 why a single `step` or `time` field would hide important differences. The examples
 explain the proposed interfaces; they do not select an integrator or settle the
 detailed design of any numerical subsystem.
@@ -99,6 +99,18 @@ and exchange data at specified stages. A coupled method must define that schedul
 There is no proposed global clock to which all routines must conform. The existing
 [electronic-evolution research](../research/reference-campaign/dynamics-response.md)
 leaves these choices to the focused study.
+
+For propagated electronic methods, two histories are distinct and must not be
+conflated: the **physical memory** of the model (in TDDFT, the XC functional's
+dependence on its own past — which turns the propagated system into a delay
+differential equation) and the **numerical multistep history** a propagation
+scheme carries (previous orbital vectors, previous Hamiltonians behind every
+linearized or extrapolated update). The first is a modeling decision whose
+restart payload is definitional; the second is an algorithmic control with
+stability and order properties of its own. A restart that preserves one while
+discarding the other produces a different procedure, not a continuation (the
+electronic-time-evolution expedition grounds this against the propagator
+literature; its continuation-state table enumerates both histories' state).
 
 ## 4. What this requires from the interfaces
 

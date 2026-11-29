@@ -1,12 +1,21 @@
 # Exvasperated: overarching design draft
 
-**Draft 0.3 — 2026-11-29.** This proposal draws on the
+**Draft 0.4 — 2026-11-29.** This proposal draws on the
 [core reading](../research/core-design-study.md),
 [broad reference campaign](../research/reference-campaign/README.md),
 [initial source studies](../research/first-pass/README.md) and the
-[focused expedition reports](../research/expeditions/README.md). The engine is
-not yet implemented. Each calculation subsystem still needs a focused study
-before its detailed design and implementation.
+[focused expedition reports](../research/expeditions/README.md). All 16
+expeditions under `exv-8lk` are delivered; the engine is not yet implemented.
+
+Draft 0.4 revisions (from the final eight expedition reports, tracked as
+`exvasperated-09e`): the two-histories distinction for propagated electronic
+methods; method-family continuation-state tables as recording-policy inputs;
+the response-composition handshake made an explicit field obligation; hybrid
+mixing records, EXX k-sampling policy and dispersion composition as declared
+model choices; localization as procedure with populations as declared models;
+solver/root semantics and post-hoc operations reported; learned-model
+providers with per-model licensing and uncertainty reported, never silently
+consumed.
 
 Draft 0.3 revisions (from the first eight expedition reports, tracked as
 `exvasperated-3xx`): HDF5 parallel/thread-safe build exclusivity priced into

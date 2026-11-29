@@ -1,6 +1,6 @@
 # Interfaces, compatibility and delivery
 
-Part of [design draft 0.3](README.md). Researchers should be able to switch without
+Part of [design draft 0.4](README.md). Researchers should be able to switch without
 changing how they prepare calculations, run jobs or use the results. Native and
 compatibility interfaces call the same engine. The tests must cover the methods
 and workflows people actually use.
@@ -208,6 +208,14 @@ allocator/deallocation identity and completion lifetime; transferring control
 does not require the foreign routine to acquire a right to free the storage.
 Shared read-only inputs and scoped borrows remain available where concretely
 needed. A language boundary is not an instruction to copy, repack or migrate data.
+A learned interatomic model is a foreign provider with terms per model: code
+licenses and trained-model redistribution terms differ (the learned-models
+expedition records GAP's academic-noncommercial ASL and MACE's per-model
+split), so a portable data package must name the exact model, version and
+terms it carries — no family-level answer exists. The provider's uncertainty
+estimates are reported to the caller; the driver may act on them only through
+its declared policy, never by silently treating an uncertainty signal as an
+accuracy claim.
 
 Extensions supply specific parts of a calculation, with interfaces such as:
 

@@ -1,6 +1,6 @@
 # Core structure, interfaces and memory
 
-Part of [design draft 0.3](README.md). This describes the proposed components,
+Part of [design draft 0.4](README.md). This describes the proposed components,
 what data they keep, and how they call each other. Language, package boundaries
 and deployment remain open. The tests described here have not been implemented.
 

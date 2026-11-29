@@ -1,6 +1,6 @@
 # Calculation model and composition
 
-Part of [design draft 0.3](README.md). This describes how to prepare a calculation,
+Part of [design draft 0.4](README.md). This describes how to prepare a calculation,
 what data it keeps, and how its routines work together. The routines themselves
 remain outlines. See the sources in the [reading study](../research/core-design-study.md).
 
@@ -138,6 +138,27 @@ protocol), never silently accept a root. Entropy contributions carry the same
 derivative obligations as the energy: a force or stress consistent with the
 internal energy alone is not consistent with the reported free energy.
 
+Declared model choices extend beyond occupations. A hybrid selection is a
+record: kernel family, mixing fractions, screening parameter(s) with the
+erratum-established one-or-two-omega structure, the short-range-semilocal
+rescaling convention, and the EXX k-sampling policy (mesh, regularization
+method and parameters, any downsampling) — a calculation that downsampled is
+not the same calculation as one that did not. A dispersion correction is a
+declared composition: added as a separate term or folded into the functional,
+with its parameter provenance and its analytic-derivative status stated. A
+localized-representation analysis is a procedure, not a canonicalization:
+gauge, window decisions and localization algorithm belong to the calculation's
+declared state, and population definitions are declared models whose PAW
+reconstruction is checked against direct integration. Solver-level semantics
+are declared too: quasiparticle root policies (which root is reported when
+several exist, what the fallback is) and any post-hoc operations (symmetrization,
+mean removal, sum-rule enforcement) are named so raw and projected tensors
+remain distinguishable. A learned-model provider is an extension under the
+extension-boundary rules: its training-set and model-version identity belong
+to the calculation's declared state, and its uncertainty estimates are
+reported to the caller, never silently consumed as a substitute for a
+declared accuracy claim.
+
 ### Example: cell relaxation
 
 1. The relaxation driver constructs the selected electronic problem for its
@@ -257,3 +278,12 @@ Different calculations may reuse a numerical operation while interpreting its
 inputs differently. Specify how two methods interact and test them together.
 Adding a method includes its setup, working data, outcomes, output/restart
 adapters and tests. These belong with the method, without a central policy table.
+For a response method composed with a stationary electronic solve, the
+composition carries an explicit handshake: what the response solve receives
+(occupation model and ensemble declaration, charge and eigen residuals
+quantified per sector, one-center state with its channel limits, the
+functional record with derivative-order availability) and what it declares
+back (which perturbation at which tolerance, whether self-consistency was
+reached, which post-hoc operations were applied). The response/spectroscopy
+expedition enumerates these fields; the composition obligation in
+verification.md §3 is discharged with them.
