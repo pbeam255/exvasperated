@@ -15,6 +15,7 @@ bytes and license; access blocks are recorded, never bypassed.
 | [xc-spin-orbital.md](xc-spin-orbital.md) | `exv-8lk.5` | 5 | Noncollinear XC taxonomy judged against exact gradient expansion; Libxc noncollinear absent through 7.1.2; errata chains |
 | [electrostatics-boundaries.md](electrostatics-boundaries.md) | `exv-8lk.4` | 4 | Ewald assembly proved η-invariant; scope map; boundary regimes; charged-cell/field families |
 | [stationary-electronic.md](stationary-electronic.md) | `exv-8lk.7` | 7 | SCF fixed-point/unified-mixer mathematics; two-residual structure; smearing non-monotonicity and non-unique μ; branch/continuation semantics |
+| [forces-stress.md](forces-stress.md) | `exv-8lk.8` | 8 | HF/Pulay inventory with fixed-N_PW basis policy; NM stress second-hand with ABINIT erratum + citation fix; nine consistency classes; FD/AD oracle analysis; RPA/MP2 forces separate class |
 
 ## Cross-report integration notes
 
@@ -31,7 +32,7 @@ bytes and license; access blocks are recorded, never bypassed.
 
 ## In flight
 
-- `exv-8lk.8` forces, stress and derivatives → `forces-stress.md` (expected)
+None.
 
 ## Remaining
 
@@ -39,3 +40,10 @@ bytes and license; access blocks are recorded, never bypassed.
 `.10` response/spectroscopy, `.11` phonons/e-ph/transport, `.12` localized/embedding,
 `.13` screening/correlation/excitations, `.14` time evolution, `.15` learned models,
 `.16` execution/compatibility interfaces.
+
+## Cross-report errata propagated
+
+- The forces/stress expedition corrected the citation "PRB 32 pair (3792,
+  3806)": only PRB 32, 3792 (1985) is the Nielsen–Martin companion; PRB 32,
+  3806 is Shum et al. Corrected in the geometry report's acquisition record
+  (this README's earlier "pair" phrasing likewise superseded).
