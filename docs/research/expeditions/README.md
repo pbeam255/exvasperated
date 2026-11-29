@@ -21,6 +21,7 @@ bytes and license; access blocks are recorded, never bypassed.
 | [motion-sampling.md](motion-sampling.md) | `exv-8lk.9` | 9 | Integrator/thermostat/barostat math with per-scheme guarantees; the continuation-state table mapping every method's owned state onto the history design; NEB tangent-energies and metadynamics hill-list as state |
 | [nonlocal-exchange-dispersion.md](nonlocal-exchange-dispersion.md) | `exv-8lk.6` | 6 | EXX k-sampling taxonomy with per-code conventions; four-number Fock mixing record (HSE erratum two-omega structure); PAW erfc non-separability vs Yukawa; dispersion composition contract; dftd4 license corrected to LGPL-3.0-or-later |
 | [phonons-eph-transport.md](phonons-eph-transport.md) | `exv-8lk.11` | 11 | 2019 e-ph BTE erratum fully transcribed with downstream bindings; correction families with regimes and errata; transport ladder (RTA/iterative/LBTE/Wigner); zero-scattering and instability limits incl. the phono3py silent-repair hazard; phonopy/phono3py contracts |
+| [response-spectroscopy.md](response-spectroscopy.md) | `exv-8lk.10` | 10 | DFPT structure and metallic/generalized-overlap extension verified across 3 implementations; PAW response reconstruction (SCF vs Pulay augmentation pair); polarization/finite-field first-hand; GIPAW in full; the response-composition handshake with explicit field lists |
 
 ## Cross-report integration notes
 
@@ -41,8 +42,8 @@ None.
 
 ## Remaining
 
-`exv-8lk.10` response/spectroscopy (in flight), `.12` localized/embedding,
-`.13` screening/correlation/excitations, `.14` time evolution, `.15` learned models.
+`exv-8lk.12` localized/embedding, `.13` screening/correlation/excitations,
+`.14` time evolution, `.15` learned models.
 
 ## Cross-report errata propagated
 
@@ -50,3 +51,6 @@ None.
   3806)": only PRB 32, 3792 (1985) is the Nielsen–Martin companion; PRB 32,
   3806 is Shum et al. Corrected in the geometry report's acquisition record
   (this README's earlier "pair" phrasing likewise superseded).
+- The response expedition adds a third element to the NM stress corpus:
+  PRB 32, **3780** (1985), per the acquired Resta–Vanderbilt chapter's
+  reference list. Resta's RMP is 66, 899.

@@ -1685,6 +1685,90 @@
           "format": "pdf"
         }
       ]
+    },
+    {
+      "id": "dynresp-pead-nunes-gonze",
+      "kind": "paper",
+      "title": "Berry-phase treatment of the homogeneous electric field perturbation in insulators",
+      "authors": "R. W. Nunes, X. Gonze",
+      "year": null,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        10
+      ],
+      "purpose": "Response/spectroscopy expedition (exv-8lk.10) acquisition; see docs/research/expeditions/response-spectroscopy.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.10; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive license; APS copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/finite-field-pead.pdf",
+          "url": null,
+          "sha256": "888fe1f1f2fc1fcb7c550d933f8b38fefce961d8980ac37c0ade412b2e7d1993",
+          "bytes": 435182,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-resta-vanderbilt-chapter",
+      "kind": "paper",
+      "title": "Theory of Polarization: A Modern Approach (book chapter)",
+      "authors": "David Vanderbilt",
+      "year": null,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        10
+      ],
+      "purpose": "Response/spectroscopy expedition (exv-8lk.10) acquisition; see docs/research/expeditions/response-spectroscopy.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.10; reading depth per the report's scope record.",
+      "license": "author-hosted local copy; publisher copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/polarization-chapter.pdf",
+          "url": null,
+          "sha256": "00a9d6b670a75370b1bfb2978ddf52a236422185829c1b8af3916537f7dc4687",
+          "bytes": 941848,
+          "format": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "dynresp-souza-localization",
+      "kind": "paper",
+      "title": "Polarization and localization in insulators: generating function approach",
+      "authors": "Ivo Souza, Tod J. Wilkens, R. M. Martin",
+      "year": null,
+      "canonical_url": null,
+      "doi": null,
+      "buckets": [
+        10
+      ],
+      "purpose": "Response/spectroscopy expedition (exv-8lk.10) acquisition; see docs/research/expeditions/response-spectroscopy.md",
+      "inspection": "Acquired and hash-verified 2026-11-29 during exv-8lk.10; reading depth per the report's scope record.",
+      "license": "arXiv non-exclusive license; APS copyright",
+      "license_url": null,
+      "version": null,
+      "acquisition_status": "acquired",
+      "access_note": "",
+      "assets": [
+        {
+          "path": "papers/exvasperated/dynamics-response/polarization-localization.pdf",
+          "url": null,
+          "sha256": "7a4c2892d83c46aebe8d09f322bfdacf3c3dce11bc56f67f71d875f45990f182",
+          "bytes": 453974,
+          "format": "pdf"
+        }
+      ]
     }
   ]
 }
